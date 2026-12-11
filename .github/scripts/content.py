@@ -59,6 +59,7 @@ SECTIONS = {
     "hire": {"en": ("For recruiters and clients", "roles, focus, contact"), "de": ("Für Recruiter und Kunden", "Rollen, Schwerpunkte, Kontakt")},
     "services": {"en": ("What I do", "for clients"), "de": ("Was ich mache", "für Kunden")},
     "projects": {"en": ("Featured projects", "selected work"), "de": ("Ausgewählte Projekte", "eine Auswahl")},
+    "oss": {"en": ("Open source contributions", "merged upstream"), "de": ("Open-Source-Beiträge", "upstream gemergt")},
     "timeline": {"en": ("Timeline", "2014 to today"), "de": ("Werdegang", "2014 bis heute")},
     "stack": {"en": ("Tech stack", "everything I have worked with"), "de": ("Tech-Stack", "alles, womit ich gearbeitet habe")},
     "certificates": {"en": ("Certifications", "{count} certificates"), "de": ("Zertifikate", "{count} Nachweise")},
@@ -214,11 +215,20 @@ TEXT = {
               ("Typical work", "Company websites and web apps, admin dashboards, REST APIs, Discord bots with a web dashboard, "
                                "Linux servers with monitoring"),
               ("Experience", "Coding since 2017, self-taught. I have run live services of my own, from the PlayGS Minecraft network (2017 to 2019) to Tellersonne today"),
-              ("Proof", "{count} course certificates from Programming Hub, LinkedIn Learning and freeCodeCamp, {pdfs} of them with a PDF, public code in the repositories below, and "
-                        "[VectolynCloud](https://www.bestpractices.dev/projects/16102) with the OpenSSF Best Practices badge (passing)"),
+              ("Proof", "{count} course certificates from Programming Hub, LinkedIn Learning and freeCodeCamp, {pdfs} of them with a PDF, public code in the repositories below, "
+                        "[VectolynCloud](https://www.bestpractices.dev/projects/16102) with the OpenSSF Best Practices badge (passing), and a merged fix in "
+                        "[Sentry's Dart and Flutter SDK](https://github.com/getsentry/sentry-dart/pull/4234), shipped in 10.8.0"),
               ("Availability", "Open to client projects and freelance work as well as a permanent position. Remote, on site or hybrid"),
               ("Location and languages", "Itzehoe, Germany · German (native), English"),
               ("Contact", "[contact@uplytech.de](mailto:contact@uplytech.de) or [LinkedIn](https://www.linkedin.com/in/tim-hauke-b3b24b2b5)")],
+        oss_intro="Fixes I sent to projects I don't maintain myself, reviewed and merged by their maintainers.",
+        oss_head=("Project", "Contribution", "Released in"),
+        oss_rows=[("[getsentry/sentry-dart](https://github.com/getsentry/sentry-dart)<br><sub>Sentry SDK for Dart and Flutter</sub>",
+                   "**fix(ios):** Added the missing nullability annotations to `SentryFlutterReplayScreenshotProvider.h`. "
+                   "The initializer's channel parameter was an untyped `id` named like its type, so Clang raised "
+                   "`-Wnullability-completeness` in every iOS and macOS target that imports the header. "
+                   "[#4234](https://github.com/getsentry/sentry-dart/pull/4234), fixes [#4232](https://github.com/getsentry/sentry-dart/issues/4232)",
+                   "[10.8.0-beta.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0-beta.0) (3 Dec 2026)<br>[10.8.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0) (10 Dec 2026)")],
         smaller="Smaller tools and templates",
         smaller_head=("Project", "What it does", "Language"),
         smaller_rows=[
@@ -312,11 +322,20 @@ TEXT = {
                                     "Linux-Server mit Monitoring"),
               ("Erfahrung", "Ich programmiere seit 2017 und habe es mir selbst beigebracht. Ich habe eigene Dienste im Livebetrieb geführt, "
                             "vom Minecraft-Netzwerk PlayGS (2017 bis 2019) bis zu Tellersonne heute"),
-              ("Nachweise", "{count} Kurszertifikate von Programming Hub, LinkedIn Learning und freeCodeCamp, {pdfs} davon mit PDF, öffentlicher Code in den Repositories weiter unten und "
-                            "[VectolynCloud](https://www.bestpractices.dev/projects/16102) mit dem OpenSSF-Best-Practices-Badge (Passing)"),
+              ("Nachweise", "{count} Kurszertifikate von Programming Hub, LinkedIn Learning und freeCodeCamp, {pdfs} davon mit PDF, öffentlicher Code in den Repositories weiter unten, "
+                            "[VectolynCloud](https://www.bestpractices.dev/projects/16102) mit dem OpenSSF-Best-Practices-Badge (Passing) und ein gemergter Fix im "
+                            "[Dart- und Flutter-SDK von Sentry](https://github.com/getsentry/sentry-dart/pull/4234), ausgeliefert in 10.8.0"),
               ("Verfügbarkeit", "Offen für Projektaufträge und Freelance sowie für eine Festanstellung. Remote, vor Ort oder hybrid"),
               ("Standort und Sprachen", "Itzehoe · Deutsch (Muttersprache), Englisch"),
               ("Kontakt", "[contact@uplytech.de](mailto:contact@uplytech.de) oder [LinkedIn](https://www.linkedin.com/in/tim-hauke-b3b24b2b5)")],
+        oss_intro="Fixes, die ich an Projekte geschickt habe, die ich nicht selbst betreue, geprüft und gemergt von deren Maintainern.",
+        oss_head=("Projekt", "Beitrag", "Veröffentlicht in"),
+        oss_rows=[("[getsentry/sentry-dart](https://github.com/getsentry/sentry-dart)<br><sub>Sentry-SDK für Dart und Flutter</sub>",
+                   "**fix(ios):** Fehlende Nullability-Annotationen in `SentryFlutterReplayScreenshotProvider.h` ergänzt. "
+                   "Der Channel-Parameter des Initializers war ein untypisiertes `id` mit dem Namen seines Typs, deshalb meldete Clang "
+                   "`-Wnullability-completeness` in jedem iOS- und macOS-Target, das den Header einbindet. "
+                   "[#4234](https://github.com/getsentry/sentry-dart/pull/4234), behebt [#4232](https://github.com/getsentry/sentry-dart/issues/4232)",
+                   "[10.8.0-beta.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0-beta.0) (03.12.2026)<br>[10.8.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0) (10.12.2026)")],
         smaller="Kleinere Tools und Vorlagen",
         smaller_head=("Projekt", "Was es macht", "Sprache"),
         smaller_rows=[

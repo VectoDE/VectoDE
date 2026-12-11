@@ -45,7 +45,7 @@ Du willst mich einstellen oder ein Projekt gemeinsam starten? Hier steht, was du
   <tr><td><b>Hauptstack</b></td><td>TypeScript mit Next.js, React und Node.js · Python mit FastAPI und discord.py · Go für Kommandozeilen-Tools · PostgreSQL und Prisma · Docker, Linux und Cloudflare · CI mit CodeQL, OpenSSF Scorecard und signierten Releases</td></tr>
   <tr><td><b>Typische Aufträge</b></td><td>Firmenwebsites und Web-Apps, Admin-Dashboards, REST-APIs, Discord-Bots mit Web-Dashboard, Linux-Server mit Monitoring</td></tr>
   <tr><td><b>Erfahrung</b></td><td>Ich programmiere seit 2017 und habe es mir selbst beigebracht. Ich habe eigene Dienste im Livebetrieb geführt, vom Minecraft-Netzwerk PlayGS (2017 bis 2019) bis zu Tellersonne heute</td></tr>
-  <tr><td><b>Nachweise</b></td><td>39 Kurszertifikate von Programming Hub, LinkedIn Learning und freeCodeCamp, 38 davon mit PDF, öffentlicher Code in den Repositories weiter unten und <a href="https://www.bestpractices.dev/projects/16102">VectolynCloud</a> mit dem OpenSSF-Best-Practices-Badge (Passing)</td></tr>
+  <tr><td><b>Nachweise</b></td><td>39 Kurszertifikate von Programming Hub, LinkedIn Learning und freeCodeCamp, 38 davon mit PDF, öffentlicher Code in den Repositories weiter unten, <a href="https://www.bestpractices.dev/projects/16102">VectolynCloud</a> mit dem OpenSSF-Best-Practices-Badge (Passing) und ein gemergter Fix im <a href="https://github.com/getsentry/sentry-dart/pull/4234">Dart- und Flutter-SDK von Sentry</a>, ausgeliefert in 10.8.0</td></tr>
   <tr><td><b>Verfügbarkeit</b></td><td>Offen für Projektaufträge und Freelance sowie für eine Festanstellung. Remote, vor Ort oder hybrid</td></tr>
   <tr><td><b>Standort und Sprachen</b></td><td>Itzehoe · Deutsch (Muttersprache), Englisch</td></tr>
   <tr><td><b>Kontakt</b></td><td><a href="mailto:contact@uplytech.de">contact@uplytech.de</a> oder <a href="https://www.linkedin.com/in/tim-hauke-b3b24b2b5">LinkedIn</a></td></tr>
@@ -111,6 +111,15 @@ Alle Projekte in einem Satz:
 | [Homelab-Stack](https://github.com/VectoDE/Homelab-Stack) | Mein Homelab-Setup (im Aufbau) | - |
 
 </details>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-oss-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/h-oss-de-light.svg"><img alt="Open-Source-Beiträge" src="assets/h-oss-de-light.svg" width="100%"></picture>
+
+Fixes, die ich an Projekte geschickt habe, die ich nicht selbst betreue, geprüft und gemergt von deren Maintainern.
+
+<table>
+  <tr><td><b>Projekt</b></td><td><b>Beitrag</b></td><td><b>Veröffentlicht in</b></td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart">getsentry/sentry-dart</a><br><sub>Sentry-SDK für Dart und Flutter</sub></td><td><b>fix(ios):</b> Fehlende Nullability-Annotationen in <code>SentryFlutterReplayScreenshotProvider.h</code> ergänzt. Der Channel-Parameter des Initializers war ein untypisiertes <code>id</code> mit dem Namen seines Typs, deshalb meldete Clang <code>-Wnullability-completeness</code> in jedem iOS- und macOS-Target, das den Header einbindet. <a href="https://github.com/getsentry/sentry-dart/pull/4234">#4234</a>, behebt <a href="https://github.com/getsentry/sentry-dart/issues/4232">#4232</a></td><td><a href="https://github.com/getsentry/sentry-dart/releases/tag/10.8.0-beta.0">10.8.0-beta.0</a> (03.12.2026)<br><a href="https://github.com/getsentry/sentry-dart/releases/tag/10.8.0">10.8.0</a> (10.12.2026)</td></tr>
+</table>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-timeline-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/h-timeline-de-light.svg"><img alt="Werdegang" src="assets/h-timeline-de-light.svg" width="100%"></picture>
 

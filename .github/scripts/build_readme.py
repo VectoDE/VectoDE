@@ -186,6 +186,10 @@ def build(lang):
     parts += [f"| [{p}](https://github.com/VectoDE/{p}) | {d} | {lang_ or '-'} |" for p, d, lang_ in tx["smaller_rows"]]
     parts += ["\n</details>", ""]
 
+    parts += [section("oss", lang), "", tx["oss_intro"], ""]
+    parts += [html_table([(f"<b>{h}</b>" for h in tx["oss_head"])] +
+                         [tuple(md_inline(c) for c in row) for row in tx["oss_rows"]]), ""]
+
     parts += [section("timeline", lang), "", asset("timeline", timeline_alt(tx), lang), ""]
     parts += [f"<details>\n<summary>{tx['timeline_text']}</summary>\n", "| | |", "| --- | --- |"]
     parts += [f"| **{y}** | {d} |" for y, d in tx["timeline_rows"]] + ["\n</details>", ""]
