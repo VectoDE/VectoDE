@@ -19,14 +19,14 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-about-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/h-about-de-light.svg"><img alt="Über mich" src="assets/h-about-de-light.svg" width="100%"></picture>
 
-Ich bin Tim, Full-Stack-Entwickler aus Itzehoe und habe mir das Programmieren selbst beigebracht. Ich habe [UplyTech](https://www.uplytech.de) gegründet, eine Community und ein Projekt für Entwicklung, Design, Video und Marketing, in dem ich Websites, Web-Apps, APIs und individuelle Software baue und das Ergebnis danach auch hoste und pflege.
+Ich bin Tim, Full-Stack-Entwickler aus Itzehoe und habe mir das Programmieren selbst beigebracht. Ich habe [UplyTech](https://www.uplytech.de) gegründet, eine Community für Entwicklung, Design, Video und Marketing, die ein Unternehmen werden will und in der ich Websites, Web-Apps, APIs und individuelle Software baue und das Ergebnis danach auch hoste und pflege.
 
-2014 hatte ich den ersten Kontakt mit Computern und Technik, 2016 folgten meine ersten Projekte rund um Minecraft. 2017 habe ich mit dem Programmieren angefangen und es mir mit YouTube-Tutorials beigebracht. Daraus wurde PlayGS, ein Minecraft-Netzwerk mit eigenen Plugins, Shop und TeamSpeak, das ich von 2017 bis 2019 betrieben habe. Ich habe beim SSC Phönix Kisdorf Fußball gespielt, bis das Programmieren meine Abende gefüllt hat. Die meisten meiner eigenen Projekte sind aus eigenen Problemen entstanden, etwa ein Musikbot für meinen Discord-Server oder ein Skript, das Apps nach jedem Push neu ausrollt. Die meiste Zeit steckt gerade in **Tellersonne**, meiner Koch-App für iOS und Android, live auf [tellersonne.app](https://tellersonne.app). Tellersonne läuft weiter. Dazu kommt seit Oktober 2026 [VectolynCloud](https://github.com/VectoDE/VectolynCloud). Im November und Dezember baue ich nebenbei die LineFM-App in Flutter.
+2014 hatte ich den ersten Kontakt mit Computern und Technik, 2016 folgten meine ersten Projekte rund um Minecraft. 2017 habe ich mit dem Programmieren angefangen und es mir mit YouTube-Tutorials beigebracht. Daraus wurde PlayGS, ein Minecraft-Netzwerk mit eigenen Plugins, Shop und TeamSpeak, das ich von 2017 bis 2019 betrieben habe. Ich habe beim SSC Phönix Kisdorf Fußball gespielt, bis das Programmieren meine Abende gefüllt hat. Die meisten meiner eigenen Projekte sind aus eigenen Problemen entstanden, etwa ein Musikbot für meinen Discord-Server oder ein Skript, das Apps nach jedem Push neu ausrollt. Aktuell baue ich [VectolynCloud](https://github.com/VectoDE/VectolynCloud) (seit Oktober 2026) und die [LineFM-Radio-App](https://github.com/VectoDE/linefm-radio-app) in Flutter. Meine Koch-App Tellersonne läuft außerdem auf [tellersonne.app](https://tellersonne.app).
 
 <table>
   <tr><td><b>Standort</b></td><td>Itzehoe, Schleswig-Holstein</td></tr>
-  <tr><td><b>Projekt</b></td><td>Gründer von <a href="https://www.uplytech.de">UplyTech</a>, einer Community und einem Projekt, noch kein Gewerbe</td></tr>
-  <tr><td><b>Aktuelles Projekt</b></td><td><a href="https://tellersonne.app">Tellersonne</a>, Rezepte ohne Werbung und Drittanbieter-Analyse. Dazu <a href="https://github.com/VectoDE/VectolynCloud">VectolynCloud</a> (seit Oktober 2026) und nebenbei im November und Dezember 2026 die LineFM-App in Flutter</td></tr>
+  <tr><td><b>Projekt</b></td><td>Gründer von <a href="https://www.uplytech.de">UplyTech</a>, einer Community, die ein Unternehmen werden will</td></tr>
+  <tr><td><b>Aktuelle Projekte</b></td><td><a href="https://github.com/VectoDE/VectolynCloud">VectolynCloud</a> (seit Oktober 2026) und die <a href="https://github.com/VectoDE/linefm-radio-app">LineFM-Radio-App</a> in Flutter. Tellersonne, meine Koch-App, läuft auf <a href="https://tellersonne.app">tellersonne.app</a></td></tr>
   <tr><td><b>Täglicher Stack</b></td><td>TypeScript, Next.js, Node.js, Python, Go, Prisma, Docker, Cloudflare</td></tr>
   <tr><td><b>Stacks</b></td><td>MEVN, MERN, MEEN und MENN, dazu Electron, TypeScript, MySQL, Prisma und Tailwind CSS</td></tr>
   <tr><td><b>Sprachen</b></td><td>Deutsch (Muttersprache), Englisch</td></tr>
@@ -44,7 +44,7 @@ Du willst mich einstellen oder ein Projekt gemeinsam starten? Hier steht, was du
   <tr><td><b>Im Alltag</b></td><td>Entwicklung, Auslieferung und Betrieb für Kundenprojekte, von der Oberfläche bis zum Server</td></tr>
   <tr><td><b>Hauptstack</b></td><td>TypeScript mit Next.js, React und Node.js · Python mit FastAPI und discord.py · Go für Kommandozeilen-Tools · PostgreSQL und Prisma · Docker, Linux und Cloudflare · CI mit CodeQL, OpenSSF Scorecard und signierten Releases</td></tr>
   <tr><td><b>Typische Aufträge</b></td><td>Firmenwebsites und Web-Apps, Admin-Dashboards, REST-APIs, Discord-Bots mit Web-Dashboard, Linux-Server mit Monitoring</td></tr>
-  <tr><td><b>Erfahrung</b></td><td>Ich programmiere seit 2017 und habe es mir selbst beigebracht. Ich habe eigene Dienste im Livebetrieb geführt, vom Minecraft-Netzwerk PlayGS (2017 bis 2019) bis zu Tellersonne heute</td></tr>
+  <tr><td><b>Erfahrung</b></td><td>Ich programmiere seit 2017 und habe es mir selbst beigebracht. Ich habe eigene Dienste im Livebetrieb geführt, vom Minecraft-Netzwerk PlayGS (2017 bis 2019) bis zu den Live-Diensten, die ich heute betreibe</td></tr>
   <tr><td><b>Nachweise</b></td><td>39 Kurszertifikate von Programming Hub, LinkedIn Learning und freeCodeCamp, 38 davon mit PDF, öffentlicher Code in den Repositories weiter unten, <a href="https://www.bestpractices.dev/projects/16102">VectolynCloud</a> mit dem OpenSSF-Best-Practices-Badge (Passing) und ein gemergter Fix im <a href="https://github.com/getsentry/sentry-dart/pull/4234">Dart- und Flutter-SDK von Sentry</a>, ausgeliefert in 10.8.0</td></tr>
   <tr><td><b>Verfügbarkeit</b></td><td>Offen für Projektaufträge und Freelance sowie für eine Festanstellung. Remote, vor Ort oder hybrid</td></tr>
   <tr><td><b>Standort und Sprachen</b></td><td>Itzehoe · Deutsch (Muttersprache), Englisch</td></tr>
@@ -64,7 +64,7 @@ Du willst mich einstellen oder ein Projekt gemeinsam starten? Hier steht, was du
 
 <p align="center">
   <a href="https://tellersonne.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tellersonne-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tellersonne-de-light.svg"><img alt="Tellersonne: Live auf tellersonne.app" src="assets/card-tellersonne-de-light.svg" width="49%"></picture></a>
-  <a href="https://vectobeat.uplytech.de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vectobeat-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vectobeat-de-light.svg"><img alt="VectoBeat: Live und Open Source" src="assets/card-vectobeat-de-light.svg" width="49%"></picture></a>
+  <a href="https://vectobeat.uplytech.de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vectobeat-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vectobeat-de-light.svg"><img alt="VectoBeat: Im Dezember 2026 archiviert" src="assets/card-vectobeat-de-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/VectoDE/NodCord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nodcord-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-nodcord-de-light.svg"><img alt="NodCord: Open Source" src="assets/card-nodcord-de-light.svg" width="49%"></picture></a>
@@ -79,24 +79,28 @@ Du willst mich einstellen oder ein Projekt gemeinsam starten? Hier steht, was du
   <a href="https://github.com/VectoDE/VectolynCloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vectolyncloud-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vectolyncloud-de-light.svg"><img alt="VectolynCloud: Open Source, OpenSSF Passing" src="assets/card-vectolyncloud-de-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
+  <a href="https://github.com/VectoDE/linefm-radio-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-linefm-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-linefm-de-light.svg"><img alt="LineFM Radio App: Open Source, in Entwicklung" src="assets/card-linefm-de-light.svg" width="49%"></picture></a>
   <a href="https://github.com/VectoDE/Notebook-LM-Klon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-relationnotes-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-relationnotes-de-light.svg"><img alt="RelationNotes: Open Source" src="assets/card-relationnotes-de-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/VectoDE/LifeVerse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lifeverse-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-lifeverse-de-light.svg"><img alt="LifeVerse: Spiel, teilweise in Konzeption" src="assets/card-lifeverse-de-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/VectoDE/LifeVerse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lifeverse-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-lifeverse-de-light.svg"><img alt="LifeVerse: Konzept, im Dezember 2026 archiviert" src="assets/card-lifeverse-de-light.svg" width="49%"></picture></a>
 </p>
 
 Alle Projekte in einem Satz:
 
 - [Tellersonne](https://tellersonne.app): Eine ruhige Koch-App für iOS, Android und Tablets, mit öffentlichen Rezeptseiten und Web-Adminbereich. Keine Werbung, keine Drittanbieter-Analyse.
-- [VectoBeat](https://vectobeat.uplytech.de): Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel.
+- [VectoBeat](https://vectobeat.uplytech.de): Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel. Repository archiviert.
 - [NodCord](https://github.com/VectoDE/NodCord): Eine Express-API mit eingebautem Discord-Bot und Dashboard. Dein Frontend läuft in der API oder eigenständig.
 - [ServerCommander](https://github.com/VectoDE/ServerCommander): Ein modulares Kommandozeilen-Tool, mit dem du lokale und entfernte Server per SSH, FTP und mehr verwaltest.
 - [Self-Updater](https://github.com/VectoDE/Self-Updater): Beobachtet ein GitHub- oder GitLab-Repository und aktualisiert deine App unter PM2 oder Docker, sobald etwas Neues kommt.
 - [Linux Server Setup](https://github.com/VectoDE/Linux-Server-Setup-Script): Macht aus einer frischen Debian-, Ubuntu-, CentOS- oder RHEL-Maschine einen Produktions-Webserver mit Nginx, PHP, MySQL, Node.js, Fail2Ban und SSL.
 - [Portfolio](https://github.com/VectoDE/Portfolio): Portfolio-Website mit eigenem Dashboard und eigener API für Projekte und Inhalte.
 - [VectolynCloud](https://github.com/VectoDE/VectolynCloud): Baukasten für ein eigenes Minecraft-Netzwerk. Die eigene Cloud verwaltet Proxys, Server und Plugins, Java- und Bedrock-Spieler spielen zusammen.
+- [LineFM Radio App](https://github.com/VectoDE/linefm-radio-app): Flutter-App zum Live-Hören der LINEFM-Sender auf Android, iOS, Web, Windows, macOS und Linux.
 - [RelationNotes](https://github.com/VectoDE/Notebook-LM-Klon): Recherche-Notizbuch nach dem Vorbild von NotebookLM: hybride Suche über eigene Quellen, läuft als ein Cloudflare Worker mit D1 und R2.
-- [LifeVerse](https://github.com/VectoDE/LifeVerse): Konzept für eine Open-World-Lebenssimulation mit dynamischer Story, KI-gesteuerten Figuren und Mehrspieler-Modus.
+- [LifeVerse](https://github.com/VectoDE/LifeVerse): Konzept für eine Open-World-Lebenssimulation mit dynamischer Story, KI-gesteuerten Figuren und Mehrspieler-Modus. Repository archiviert.
 
-<p align="center"><sub>Live-Seiten: Tellersonne <a href="https://tellersonne.app">tellersonne.app</a>, VectoBeat <a href="https://vectobeat.uplytech.de">vectobeat.uplytech.de</a>, UplyTech <a href="https://www.uplytech.de">www.uplytech.de</a></sub></p>
+<p align="center"><sub>Live-Seiten: Tellersonne <a href="https://tellersonne.app">tellersonne.app</a>, UplyTech <a href="https://www.uplytech.de">www.uplytech.de</a></sub></p>
 
 <details>
 <summary><b>Kleinere Tools und Vorlagen</b></summary>
@@ -105,10 +109,10 @@ Alle Projekte in einem Satz:
 | --- | --- | --- |
 | [PHP-API](https://github.com/VectoDE/PHP-API) | REST-API mit SQLite, JWT-Login und Benutzerverwaltung | PHP |
 | [Password-Checker](https://github.com/VectoDE/Password-Checker) | Prüft, ob ein Passwort in bekannten Leaks auftaucht und wie stark es ist | Go |
-| [ID-Generator](https://github.com/VectoDE/ID-Generator) | Erzeugt IDs nach eigenem Muster, zum Beispiel `KG [project]#1-2 [role]\2024` | JavaScript |
+| [ID-Generator](https://github.com/VectoDE/ID-Generator) | Erzeugt IDs nach eigenem Muster, dazu UUID, ULID, NanoID und Snowflake | TypeScript |
 | [ExpressJS-Template](https://github.com/VectoDE/ExpressJS-Template) | Ausgangspunkt für Node.js-Web-Apps mit Express | JavaScript |
 | [HTML-Template](https://github.com/VectoDE/HTML-Template) | Eine `index.html`, die fast jedes HTML5-Element mit Barrierefreiheits-Best-Practices zeigt | HTML |
-| [Homelab-Stack](https://github.com/VectoDE/Homelab-Stack) | Mein Homelab-Setup (im Aufbau) | - |
+| [Homelab-Stack](https://github.com/VectoDE/Homelab-Stack) | Mein Homelab-Setup (im Aufbau) | Shell |
 
 </details>
 
@@ -288,7 +292,7 @@ Sprachen, die ich noch nicht genutzt habe, jeweils mit Projektideen, die ich vie
 
 | Organisation | Rolle |
 | --- | --- |
-| [UplyTech](https://github.com/UplyTech) | Gründer. Community und Projekt für Entwicklung, Design, Video und Marketing ([www.uplytech.de](https://www.uplytech.de)) |
+| [UplyTech](https://github.com/UplyTech) | Gründer. Community für Entwicklung, Design, Video und Marketing, die ein Unternehmen werden will ([www.uplytech.de](https://www.uplytech.de)) |
 | [PlayGS Netzwerk](https://github.com/PlayGS-Netzwerk) | Gründer, 2017 bis 2019. Früheres Minecraft-Netzwerk mit allen Spielmodi an einem Ort |
 | [ServerwerkNET](https://github.com/ServerwerkNET) | Entwicklungsorganisation, 2018 bis 2020. Früheres Projekt |
 | [MitFits Gaming](https://github.com/Mitfits-Gaming) | E-Sport-Club im April 2025 gegründet, im September 2026 übergeben |

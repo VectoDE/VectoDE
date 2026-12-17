@@ -1,0 +1,19 @@
+name: Profile correction or update
+description: Report a broken link, outdated project info or a typo in the profile
+title: "[Profile] "
+labels: ["profile"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or outdated?
+      description: Name the section (English and/or German) and what it should say instead.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Source
+      description: Link to the repository or site that proves the correct information.
+    validations:
+      required: true
