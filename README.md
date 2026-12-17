@@ -31,6 +31,7 @@ My first contact with computers and tech came in 2014, and my first Minecraft pr
   <tr><td><b>Stacks</b></td><td>MEVN, MERN, MEEN and MENN, plus Electron, TypeScript, MySQL, Prisma and Tailwind CSS</td></tr>
   <tr><td><b>Languages</b></td><td>German (native), English</td></tr>
   <tr><td><b>Open to</b></td><td>Client projects, freelance work and a permanent position, remote, on site or hybrid. Web apps, software, APIs and Discord bots</td></tr>
+  <tr><td><b>Open source</b></td><td>Merged iOS fix in Sentry's Dart and Flutter SDK (<a href="https://github.com/getsentry/sentry-dart/pull/4234">#4234</a>), shipped in the <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.8.0">Sentry 10.8.0 update</a></td></tr>
   <tr><td><b>Fun fact</b></td><td>I like taking a system that grew messy and making it fast and scalable</td></tr>
   <tr><td><b>Contact</b></td><td>UplyTech: <a href="mailto:contact@uplytech.de">contact@uplytech.de</a> or <a href="mailto:timhauke@uplytech.de">timhauke@uplytech.de</a>. Personal, not UplyTech: <a href="mailto:timhauke99@gmail.com">timhauke99@gmail.com</a></td></tr>
 </table>

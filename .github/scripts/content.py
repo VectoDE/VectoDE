@@ -200,6 +200,7 @@ TEXT = {
                ("Stacks", "MEVN, MERN, MEEN and MENN, plus Electron, TypeScript, MySQL, Prisma and Tailwind CSS"),
                ("Languages", "German (native), English"),
                ("Open to", "Client projects, freelance work and a permanent position, remote, on site or hybrid. Web apps, software, APIs and Discord bots"),
+               ("Open source", "Merged iOS fix in Sentry's Dart and Flutter SDK ([#4234](https://github.com/getsentry/sentry-dart/pull/4234)), shipped in the [Sentry 10.8.0 update](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0)"),
                ("Fun fact", "I like taking a system that grew messy and making it fast and scalable"),
                ("Contact", "UplyTech: [contact@uplytech.de](mailto:contact@uplytech.de) or [timhauke@uplytech.de](mailto:timhauke@uplytech.de). "
                            "Personal, not UplyTech: [timhauke99@gmail.com](mailto:timhauke99@gmail.com)")],
@@ -307,6 +308,7 @@ TEXT = {
                ("Stacks", "MEVN, MERN, MEEN und MENN, dazu Electron, TypeScript, MySQL, Prisma und Tailwind CSS"),
                ("Sprachen", "Deutsch (Muttersprache), Englisch"),
                ("Offen für", "Projektaufträge, Freelance und Festanstellung, remote, vor Ort oder hybrid. Web-Apps, Software, APIs und Discord-Bots"),
+               ("Open Source", "Gemergter iOS-Fix im Dart- und Flutter-SDK von Sentry ([#4234](https://github.com/getsentry/sentry-dart/pull/4234)), enthalten im [Sentry-Update 10.8.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0)"),
                ("Fun Fact", "Ich nehme gern ein System, das unübersichtlich gewachsen ist, und mache es schnell und skalierbar"),
                ("Kontakt", "UplyTech: [contact@uplytech.de](mailto:contact@uplytech.de) oder [timhauke@uplytech.de](mailto:timhauke@uplytech.de). "
                            "Privat, nicht UplyTech: [timhauke99@gmail.com](mailto:timhauke99@gmail.com)")],
