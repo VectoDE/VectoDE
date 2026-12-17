@@ -10,7 +10,7 @@ LANGS = ("en", "de")
 
 # What I'm working on right now. Shown in the hero inspector ("Currently building").
 # You can also edit it directly in the hero SVGs: search for "STATUS".
-STATUS = "Tellersonne"
+STATUS = "VectolynCloud & LineFM"
 
 LINKS = {
     "company": "https://www.uplytech.de",
@@ -77,9 +77,9 @@ PROJECTS = [
       "de": "Eine ruhige Koch-App für iOS, Android und Tablets, mit öffentlichen Rezeptseiten und Web-Adminbereich. Keine Werbung, keine Drittanbieter-Analyse."},
      ["TypeScript", "Cloudflare", "iOS", "Android"]),
     ("vectobeat", "VectoBeat", "https://vectobeat.uplytech.de", "wave",
-     {"en": "Live and open source", "de": "Live und Open Source"},
-     {"en": "Discord music bot with Lavalink v4 audio, playlists, fast queue handling and a dynamic equalizer, plus a Next.js control panel.",
-      "de": "Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel."},
+     {"en": "Archived in December 2026", "de": "Im Dezember 2026 archiviert"},
+     {"en": "Discord music bot with Lavalink v4 audio, playlists, fast queue handling and a dynamic equalizer, plus a Next.js control panel. Repository archived.",
+      "de": "Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel. Repository archiviert."},
      ["Python", "discord.py", "Lavalink", "Next.js"]),
     ("nodcord", "NodCord", "https://github.com/VectoDE/NodCord", "nodes",
      {"en": "Open source", "de": "Open Source"},
@@ -111,15 +111,20 @@ PROJECTS = [
      {"en": "Kit for running your own Minecraft network. Its own cloud manages proxies, servers and plugins, and Java and Bedrock players play together.",
       "de": "Baukasten für ein eigenes Minecraft-Netzwerk. Die eigene Cloud verwaltet Proxys, Server und Plugins, Java- und Bedrock-Spieler spielen zusammen."},
      ["Java", "Gradle", "Docker"]),
+    ("linefm", "LineFM Radio App", "https://github.com/VectoDE/linefm-radio-app", "wave",
+     {"en": "Open source, in development", "de": "Open Source, in Entwicklung"},
+     {"en": "Flutter app for listening to the LINEFM radio stations live on Android, iOS, web, Windows, macOS and Linux.",
+      "de": "Flutter-App zum Live-Hören der LINEFM-Sender auf Android, iOS, Web, Windows, macOS und Linux."},
+     ["Dart", "Flutter", "Radio"]),
     ("relationnotes", "RelationNotes", "https://github.com/VectoDE/Notebook-LM-Klon", "nodes",
      {"en": "Open source", "de": "Open Source"},
      {"en": "Research notebook in the style of NotebookLM: hybrid search over your own sources, running as one Cloudflare Worker with D1 and R2.",
       "de": "Recherche-Notizbuch nach dem Vorbild von NotebookLM: hybride Suche über eigene Quellen, läuft als ein Cloudflare Worker mit D1 und R2."},
      ["TypeScript", "Hono", "Cloudflare"]),
     ("lifeverse", "LifeVerse", "https://github.com/VectoDE/LifeVerse", "orbit",
-     {"en": "Game, partly in concept", "de": "Spiel, teilweise in Konzeption"},
-     {"en": "Concept for an open-world life simulator with a dynamic story, AI-driven characters and multiplayer.",
-      "de": "Konzept für eine Open-World-Lebenssimulation mit dynamischer Story, KI-gesteuerten Figuren und Mehrspieler-Modus."},
+     {"en": "Concept, archived in December 2026", "de": "Konzept, im Dezember 2026 archiviert"},
+     {"en": "Concept for an open-world life simulator with a dynamic story, AI-driven characters and multiplayer. Repository archived.",
+      "de": "Konzept für eine Open-World-Lebenssimulation mit dynamischer Story, KI-gesteuerten Figuren und Mehrspieler-Modus. Repository archiviert."},
      ["Game design", "Multiplayer"]),
 ]
 
@@ -177,19 +182,20 @@ TEXT = {
         hero_alt="Tim Hauke (VectoDE): founder of UplyTech and full-stack developer from Itzehoe, Germany",
         about=[
             "I'm Tim, a self-taught full-stack developer from Itzehoe in northern Germany. I founded [UplyTech](https://www.uplytech.de), "
-            "a community and project for development, design, video and marketing, where I build websites, web apps, APIs and custom software and then host and maintain what I ship.",
+            "a community for development, design, video and marketing that is on its way to becoming a company, where I build websites, web apps, APIs and custom software and then host and maintain what I ship.",
             "My first contact with computers and tech came in 2014, and my first Minecraft projects followed in 2016. In 2017 I started coding and taught myself from YouTube tutorials. That led to "
             "PlayGS, a Minecraft network with its own plugins, a shop and a TeamSpeak that I ran from 2017 to 2019. "
             "I played football for SSC Phönix Kisdorf until programming took over my evenings. Most of my own projects started as fixes "
             "for my own problems, like a music bot for my Discord server or a script that redeploys apps when I push. "
-            "Most of my time right now goes into **Tellersonne**, my cooking app for iOS and Android, live at [tellersonne.app](https://tellersonne.app). "
-            "Tellersonne keeps running. Since October 2026 I've also been working on [VectolynCloud](https://github.com/VectoDE/VectolynCloud). "
-            "In November and December I'm building the LineFM app in Flutter on the side.",
+            "Right now I am building [VectolynCloud](https://github.com/VectoDE/VectolynCloud) (since October 2026) and the "
+            "[LineFM radio app](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+            "My cooking app Tellersonne also runs at [tellersonne.app](https://tellersonne.app).",
         ],
         facts=[("Based in", "Itzehoe, Schleswig-Holstein, Germany"),
-               ("Project", "Founder of [UplyTech](https://www.uplytech.de), a community and project, not yet a registered business"),
-               ("Working on", "[Tellersonne](https://tellersonne.app), recipes without ads or third-party analytics. "
-                            f"Also [VectolynCloud](https://github.com/VectoDE/VectolynCloud) (since October 2026) and, on the side in November and December 2026, the LineFM app in Flutter"),
+               ("Project", "Founder of [UplyTech](https://www.uplytech.de), a community on its way to becoming a company"),
+               ("Working on", "[VectolynCloud](https://github.com/VectoDE/VectolynCloud) (since October 2026) and the "
+                            "[LineFM radio app](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+                            "Tellersonne, my cooking app, runs at [tellersonne.app](https://tellersonne.app)"),
                ("Day-to-day stack", "TypeScript, Next.js, Node.js, Python, Go, Prisma, Docker, Cloudflare"),
                ("Stacks", "MEVN, MERN, MEEN and MENN, plus Electron, TypeScript, MySQL, Prisma and Tailwind CSS"),
                ("Languages", "German (native), English"),
@@ -214,7 +220,7 @@ TEXT = {
                                "PostgreSQL and Prisma · Docker, Linux and Cloudflare · CI with CodeQL, OpenSSF Scorecard and signed releases"),
               ("Typical work", "Company websites and web apps, admin dashboards, REST APIs, Discord bots with a web dashboard, "
                                "Linux servers with monitoring"),
-              ("Experience", "Coding since 2017, self-taught. I have run live services of my own, from the PlayGS Minecraft network (2017 to 2019) to Tellersonne today"),
+              ("Experience", "Coding since 2017, self-taught. I have run live services of my own, from the PlayGS Minecraft network (2017 to 2019) to the live services I run today"),
               ("Proof", "{count} course certificates from Programming Hub, LinkedIn Learning and freeCodeCamp, {pdfs} of them with a PDF, public code in the repositories below, "
                         "[VectolynCloud](https://www.bestpractices.dev/projects/16102) with the OpenSSF Best Practices badge (passing), and a merged fix in "
                         "[Sentry's Dart and Flutter SDK](https://github.com/getsentry/sentry-dart/pull/4234), shipped in 10.8.0"),
@@ -234,10 +240,10 @@ TEXT = {
         smaller_rows=[
             ("PHP-API", "REST API with SQLite storage, JWT login and user management", "PHP"),
             ("Password-Checker", "Checks whether a password shows up in known leaks and how strong it is", "Go"),
-            ("ID-Generator", "Builds custom IDs from your own pattern, for example `KG [project]#1-2 [role]\\2024`", "JavaScript"),
+            ("ID-Generator", "Builds custom IDs from your own pattern, plus UUID, ULID, NanoID and Snowflake", "TypeScript"),
             ("ExpressJS-Template", "Starting point for Node.js web apps on Express", "JavaScript"),
             ("HTML-Template", "One `index.html` that shows nearly every HTML5 element with accessibility best practices", "HTML"),
-            ("Homelab-Stack", "My homelab setup (work in progress)", ""),
+            ("Homelab-Stack", "My homelab setup (work in progress)", "Shell"),
         ],
         timeline_text="Timeline as text",
         timeline_rows=[
@@ -266,7 +272,7 @@ TEXT = {
         stats_alt="GitHub activity: contributions and commits in the last year, current streak, repositories, stars, followers and languages",
         stats_note="Built from the GitHub API by a daily workflow in this repository.",
         org_head=("Organisation", "Role"),
-        orgs=[("UplyTech", "https://github.com/UplyTech", "Founder. Community and project for development, design, video and marketing ([www.uplytech.de](https://www.uplytech.de))"),
+        orgs=[("UplyTech", "https://github.com/UplyTech", "Founder. Community for development, design, video and marketing, on its way to becoming a company ([www.uplytech.de](https://www.uplytech.de))"),
               ("PlayGS Netzwerk", "https://github.com/PlayGS-Netzwerk", "Founder, 2017 to 2019. Former Minecraft network with every game mode in one place"),
               ("ServerwerkNET", "https://github.com/ServerwerkNET", "Development organisation, 2018 to 2020. Former project"),
               ("MitFits Gaming", "https://github.com/Mitfits-Gaming", "Founded the esports club in April 2025, handed over in September 2026")],
@@ -283,19 +289,20 @@ TEXT = {
         hero_alt="Tim Hauke (VectoDE): Gründer von UplyTech und Full-Stack-Entwickler aus Itzehoe",
         about=[
             "Ich bin Tim, Full-Stack-Entwickler aus Itzehoe und habe mir das Programmieren selbst beigebracht. Ich habe [UplyTech](https://www.uplytech.de) gegründet, "
-            "eine Community und ein Projekt für Entwicklung, Design, Video und Marketing, in dem ich Websites, Web-Apps, APIs und individuelle Software baue und das Ergebnis danach auch hoste und pflege.",
+            "eine Community für Entwicklung, Design, Video und Marketing, die ein Unternehmen werden will und in der ich Websites, Web-Apps, APIs und individuelle Software baue und das Ergebnis danach auch hoste und pflege.",
             "2014 hatte ich den ersten Kontakt mit Computern und Technik, 2016 folgten meine ersten Projekte rund um Minecraft. 2017 habe ich mit dem Programmieren angefangen und es mir mit YouTube-Tutorials beigebracht. Daraus wurde "
             "PlayGS, ein Minecraft-Netzwerk mit eigenen Plugins, Shop und TeamSpeak, das ich von 2017 bis 2019 betrieben habe. "
             "Ich habe beim SSC Phönix Kisdorf Fußball gespielt, bis das Programmieren meine Abende gefüllt hat. Die meisten meiner eigenen Projekte "
             "sind aus eigenen Problemen entstanden, etwa ein Musikbot für meinen Discord-Server oder ein Skript, das Apps nach jedem Push neu ausrollt. "
-            "Die meiste Zeit steckt gerade in **Tellersonne**, meiner Koch-App für iOS und Android, live auf [tellersonne.app](https://tellersonne.app). "
-            "Tellersonne läuft weiter. Dazu kommt seit Oktober 2026 [VectolynCloud](https://github.com/VectoDE/VectolynCloud). "
-            "Im November und Dezember baue ich nebenbei die LineFM-App in Flutter.",
+            "Aktuell baue ich [VectolynCloud](https://github.com/VectoDE/VectolynCloud) (seit Oktober 2026) und die "
+            "[LineFM-Radio-App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+            "Meine Koch-App Tellersonne läuft außerdem auf [tellersonne.app](https://tellersonne.app).",
         ],
         facts=[("Standort", "Itzehoe, Schleswig-Holstein"),
-               ("Projekt", "Gründer von [UplyTech](https://www.uplytech.de), einer Community und einem Projekt, noch kein Gewerbe"),
-               ("Aktuelles Projekt", "[Tellersonne](https://tellersonne.app), Rezepte ohne Werbung und Drittanbieter-Analyse. "
-                                  f"Dazu [VectolynCloud](https://github.com/VectoDE/VectolynCloud) (seit Oktober 2026) und nebenbei im November und Dezember 2026 die LineFM-App in Flutter"),
+               ("Projekt", "Gründer von [UplyTech](https://www.uplytech.de), einer Community, die ein Unternehmen werden will"),
+               ("Aktuelle Projekte", "[VectolynCloud](https://github.com/VectoDE/VectolynCloud) (seit Oktober 2026) und die "
+                                  "[LineFM-Radio-App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+                                  "Tellersonne, meine Koch-App, läuft auf [tellersonne.app](https://tellersonne.app)"),
                ("Täglicher Stack", "TypeScript, Next.js, Node.js, Python, Go, Prisma, Docker, Cloudflare"),
                ("Stacks", "MEVN, MERN, MEEN und MENN, dazu Electron, TypeScript, MySQL, Prisma und Tailwind CSS"),
                ("Sprachen", "Deutsch (Muttersprache), Englisch"),
@@ -321,7 +328,7 @@ TEXT = {
               ("Typische Aufträge", "Firmenwebsites und Web-Apps, Admin-Dashboards, REST-APIs, Discord-Bots mit Web-Dashboard, "
                                     "Linux-Server mit Monitoring"),
               ("Erfahrung", "Ich programmiere seit 2017 und habe es mir selbst beigebracht. Ich habe eigene Dienste im Livebetrieb geführt, "
-                            "vom Minecraft-Netzwerk PlayGS (2017 bis 2019) bis zu Tellersonne heute"),
+                            "vom Minecraft-Netzwerk PlayGS (2017 bis 2019) bis zu den Live-Diensten, die ich heute betreibe"),
               ("Nachweise", "{count} Kurszertifikate von Programming Hub, LinkedIn Learning und freeCodeCamp, {pdfs} davon mit PDF, öffentlicher Code in den Repositories weiter unten, "
                             "[VectolynCloud](https://www.bestpractices.dev/projects/16102) mit dem OpenSSF-Best-Practices-Badge (Passing) und ein gemergter Fix im "
                             "[Dart- und Flutter-SDK von Sentry](https://github.com/getsentry/sentry-dart/pull/4234), ausgeliefert in 10.8.0"),
@@ -341,10 +348,10 @@ TEXT = {
         smaller_rows=[
             ("PHP-API", "REST-API mit SQLite, JWT-Login und Benutzerverwaltung", "PHP"),
             ("Password-Checker", "Prüft, ob ein Passwort in bekannten Leaks auftaucht und wie stark es ist", "Go"),
-            ("ID-Generator", "Erzeugt IDs nach eigenem Muster, zum Beispiel `KG [project]#1-2 [role]\\2024`", "JavaScript"),
+            ("ID-Generator", "Erzeugt IDs nach eigenem Muster, dazu UUID, ULID, NanoID und Snowflake", "TypeScript"),
             ("ExpressJS-Template", "Ausgangspunkt für Node.js-Web-Apps mit Express", "JavaScript"),
             ("HTML-Template", "Eine `index.html`, die fast jedes HTML5-Element mit Barrierefreiheits-Best-Practices zeigt", "HTML"),
-            ("Homelab-Stack", "Mein Homelab-Setup (im Aufbau)", ""),
+            ("Homelab-Stack", "Mein Homelab-Setup (im Aufbau)", "Shell"),
         ],
         timeline_text="Werdegang als Text",
         timeline_rows=[
@@ -373,7 +380,7 @@ TEXT = {
         stats_alt="GitHub-Aktivität: Beiträge und Commits im letzten Jahr, aktuelle Serie, Repositories, Sterne, Follower und Sprachen",
         stats_note="Wird täglich von einem Workflow in diesem Repository aus der GitHub-API erzeugt.",
         org_head=("Organisation", "Rolle"),
-        orgs=[("UplyTech", "https://github.com/UplyTech", "Gründer. Community und Projekt für Entwicklung, Design, Video und Marketing ([www.uplytech.de](https://www.uplytech.de))"),
+        orgs=[("UplyTech", "https://github.com/UplyTech", "Gründer. Community für Entwicklung, Design, Video und Marketing, die ein Unternehmen werden will ([www.uplytech.de](https://www.uplytech.de))"),
               ("PlayGS Netzwerk", "https://github.com/PlayGS-Netzwerk", "Gründer, 2017 bis 2019. Früheres Minecraft-Netzwerk mit allen Spielmodi an einem Ort"),
               ("ServerwerkNET", "https://github.com/ServerwerkNET", "Entwicklungsorganisation, 2018 bis 2020. Früheres Projekt"),
               ("MitFits Gaming", "https://github.com/Mitfits-Gaming", "E-Sport-Club im April 2025 gegründet, im September 2026 übergeben")],
