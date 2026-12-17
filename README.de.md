@@ -31,6 +31,7 @@ Ich bin Tim, Full-Stack-Entwickler aus Itzehoe und habe mir das Programmieren se
   <tr><td><b>Stacks</b></td><td>MEVN, MERN, MEEN und MENN, dazu Electron, TypeScript, MySQL, Prisma und Tailwind CSS</td></tr>
   <tr><td><b>Sprachen</b></td><td>Deutsch (Muttersprache), Englisch</td></tr>
   <tr><td><b>Offen für</b></td><td>Projektaufträge, Freelance und Festanstellung, remote, vor Ort oder hybrid. Web-Apps, Software, APIs und Discord-Bots</td></tr>
+  <tr><td><b>Open Source</b></td><td>Gemergter iOS-Fix im Dart- und Flutter-SDK von Sentry (<a href="https://github.com/getsentry/sentry-dart/pull/4234">#4234</a>), enthalten im <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.8.0">Sentry-Update 10.8.0</a></td></tr>
   <tr><td><b>Fun Fact</b></td><td>Ich nehme gern ein System, das unübersichtlich gewachsen ist, und mache es schnell und skalierbar</td></tr>
   <tr><td><b>Kontakt</b></td><td>UplyTech: <a href="mailto:contact@uplytech.de">contact@uplytech.de</a> oder <a href="mailto:timhauke@uplytech.de">timhauke@uplytech.de</a>. Privat, nicht UplyTech: <a href="mailto:timhauke99@gmail.com">timhauke99@gmail.com</a></td></tr>
 </table>
