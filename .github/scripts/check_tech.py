@@ -9,6 +9,8 @@ Exit code 1 if anything is wrong.
 """
 
 import sys
+import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
@@ -16,10 +18,17 @@ from urllib.parse import quote
 from tech import CATEGORIES, LOGOS
 
 
-def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "VectoDE-profile-check"})
-    with urllib.request.urlopen(req, timeout=30) as res:
-        return res.status, res.read()
+def fetch(url, attempts=3):
+    """Fetch a URL and retry transient network errors instead of failing the check."""
+    for attempt in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "VectoDE-profile-check"})
+            with urllib.request.urlopen(req, timeout=30) as res:
+                return res.status, res.read()
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == attempts - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
 
 
 def check_icon(icon):
