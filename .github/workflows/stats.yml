@@ -21,11 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
-      contents: write
-      pull-requests: write
-      actions: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
@@ -37,53 +37,24 @@ jobs:
           uv run --with fonttools==4.69.1 --with brotli==1.2.1 python .github/scripts/build_stats.py
           python .github/scripts/build_readme.py
 
-      # main is protected: no direct pushes. The update goes to one long-lived
-      # branch with a single pull request that this workflow keeps updating.
-      - name: Open or update the stats pull request
+      # main is protected for people (pull request and required checks). This
+      # automation pushes directly with a deploy key that the owner made a
+      # ruleset bypass actor on purpose, so no branch and no pull request exist.
+      - name: Commit and push directly to main
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPO: ${{ github.repository }}
+          STATS_DEPLOY_KEY: ${{ secrets.STATS_DEPLOY_KEY }}
         run: |
           set -euo pipefail
-          branch="automation/profile-stats"
-          title="chore: update profile stats"
-          body="Automated stats update from the Update profile stats workflow. Pull requests created with GITHUB_TOKEN do not start workflows on their own, so the workflow approves the waiting runs and enables auto-merge."
-          if ! git diff --quiet -- assets; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git checkout -B "$branch"
-            git add assets
-            git commit -m "$title"
-            git push --force origin "$branch"
+          if [ -z "$(git status --porcelain -- assets README.md README.de.md .github/scripts/oss-sentry.json)" ]; then
+            echo "Nothing to update."
+            exit 0
           fi
-          if [ "$(gh pr list --head "$branch" --state open --json number --jq 'length')" = "0" ]; then
-            if git ls-remote --exit-code --heads origin "$branch" > /dev/null 2>&1; then
-              gh pr create --base main --head "$branch" --title "$title" --body "$body"
-            else
-              echo "No stats changes and no branch to merge."
-              exit 0
-            fi
-          fi
-          # Workflow runs started by GITHUB_TOKEN wait for an approval first.
-          # They appear a few seconds after the pull request, so poll for them,
-          # approve them and let auto-merge finish the job. Runs of several
-          # workflows can appear at different times, so only stop after the
-          # list stayed empty for a few polls.
-          approved=0
-          empty=0
-          for _ in $(seq 1 12); do
-            pending=$(gh run list --branch "$branch" --event pull_request --json databaseId,conclusion \
-              --jq '.[] | select(.conclusion == "action_required") | .databaseId')
-            if [ -n "$pending" ]; then
-              for id in $pending; do
-                gh api -X POST "repos/$REPO/actions/runs/$id/approve" || true
-              done
-              approved=1
-              empty=0
-            elif [ "$approved" = 1 ]; then
-              empty=$((empty + 1))
-              [ "$empty" -ge 3 ] && break
-            fi
-            sleep 10
-          done
-          gh pr merge "$branch" --auto --squash
+          mkdir -p ~/.ssh
+          printf '%s\n' "$STATS_DEPLOY_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2> /dev/null
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md README.de.md .github/scripts/oss-sentry.json
+          git commit -m "Update profile stats"
+          git push git@github.com:${{ github.repository }}.git HEAD:main
