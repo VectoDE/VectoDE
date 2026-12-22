@@ -11,7 +11,8 @@ Runs daily (04:17 UTC), on push to `main` when `.github/scripts/**` or the
 workflow itself changes, and manually. Regenerates the card, hero and stats
 SVGs in `assets/` with the Python scripts and commits the result directly to
 `main` as `github-actions[bot]`. Because of that direct commit, the `main`
-ruleset grants a bypass only to the GitHub Actions integration.
+ruleset only protects against deletion and force-pushes (plus linear
+history); it does not require pull requests yet (see issue #12).
 
 ### `branch-cleanup.yml` - Branch Cleanup
 
