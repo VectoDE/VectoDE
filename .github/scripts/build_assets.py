@@ -235,7 +235,12 @@ def hero(t, lang):
     o.append(f'<rect x="{x0}" y="{y + 40}" width="{x1 - x0}" height="40" rx="9" fill="{t["raised"]}" stroke="{t["line"]}"/>')
     o.append(f'<circle class="live" cx="{x0 + 19}" cy="{y + 60}" r="4.5" fill="{t["green"]}"/><circle cx="{x0 + 19}" cy="{y + 60}" r="4.5" fill="{t["green"]}"/>')
     o.append("<!-- STATUS: change the text in the next line -->")
-    o.append(live_text(STATUS, x0 + 36, y + 65.5, 15, t["text"]))
+    status_x, status_size = x0 + 36, 15
+    room = x1 - status_x - 8
+    if measure(SANS, STATUS, status_size) > room:
+        # Shrink instead of overflowing the inspector box when the project list grows.
+        status_size = max(11, status_size * room / measure(SANS, STATUS, status_size))
+    o.append(live_text(STATUS, status_x, y + 65.5, status_size, t["text"]))
 
     share = 100 / len(c["roles"])
     style = f"""{font_face()}

@@ -9,9 +9,11 @@ mirrors `gh api repos/VectoDE/VectoDE/actions/workflows`.
 
 Runs daily (04:17 UTC), on push to `main` when `.github/scripts/**` or the
 workflow itself changes, and manually. Regenerates the card, hero and stats
-SVGs in `assets/` with the Python scripts (font tooling pinned) and opens or
-updates the pull request on the long-lived `automation/profile-stats` branch
-as `github-actions[bot]`. It never pushes to `main`: the branch is protected.
+SVGs in `assets/` with the Python scripts (font tooling pinned), regenerates
+the READMEs (the open-source contributions are fetched from the GitHub API
+and cached in `.github/scripts/oss-sentry.json`), and opens or updates the
+pull request on the long-lived `automation/profile-stats` branch as
+`github-actions[bot]`. It never pushes to `main`: the branch is protected.
 
 Pull requests created with `GITHUB_TOKEN` do not start workflows on their own,
 so the job also dispatches CodeQL and Checks for the branch and enables

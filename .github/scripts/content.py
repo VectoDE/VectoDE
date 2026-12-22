@@ -10,7 +10,7 @@ LANGS = ("en", "de")
 
 # What I'm working on right now. Shown in the hero inspector ("Currently building").
 # You can also edit it directly in the hero SVGs: search for "STATUS".
-STATUS = "VectolynCloud & LineFM"
+STATUS = "VectolynCloud, LineFM App & Tellersonne"
 
 LINKS = {
     "company": "https://www.uplytech.de",
@@ -111,7 +111,7 @@ PROJECTS = [
      {"en": "Kit for running your own Minecraft network. Its own cloud manages proxies, servers and plugins, and Java and Bedrock players play together.",
       "de": "Baukasten für ein eigenes Minecraft-Netzwerk. Die eigene Cloud verwaltet Proxys, Server und Plugins, Java- und Bedrock-Spieler spielen zusammen."},
      ["Java", "Gradle", "Docker"]),
-    ("linefm", "LineFM Radio App", "https://github.com/VectoDE/linefm-radio-app", "wave",
+    ("linefm", "LineFM App", "https://github.com/VectoDE/linefm-radio-app", "wave",
      {"en": "Open source, in development", "de": "Open Source, in Entwicklung"},
      {"en": "Flutter app for listening to the LINEFM radio stations live on Android, iOS, web, Windows, macOS and Linux.",
       "de": "Flutter-App zum Live-Hören der LINEFM-Sender auf Android, iOS, Web, Windows, macOS und Linux."},
@@ -137,11 +137,11 @@ TIMELINE = {
     "en": [("2014", ["First contact with", "computers and tech"]), ("2016", ["First Minecraft", "projects"]),
            ("2017", ["Started coding,", "founded PlayGS"]), ("2021", ["First", "certificates"]),
            ("2023", ["PHP, Laravel, Linux,", "volunteer CMO"]), ("2024", ["NodCord and the", "UplyTech API"]),
-           ("2025", ["VectoBeat and", "new UplyTech site"]), ("2026", ["Started Tellersonne,", "VectolynCloud (Oct);", "LineFM in Flutter on", "the side (Nov/Dec)"])],
+           ("2025", ["VectoBeat and", "new UplyTech site"]), ("2026", ["Started Tellersonne,", "VectolynCloud (Oct);", "LineFM App in Flutter on", "the side (Nov/Dec)"])],
     "de": [("2014", ["Erster Kontakt mit", "Computern und Technik"]), ("2016", ["Erste Projekte rund", "um Minecraft"]),
            ("2017", ["Programmieren,", "PlayGS gegründet"]), ("2021", ["Erste", "Zertifikate"]),
            ("2023", ["PHP, Laravel, Linux,", "ehrenamtl. CMO"]), ("2024", ["NodCord und die", "UplyTech-API"]),
-           ("2025", ["VectoBeat und neue", "UplyTech-Website"]), ("2026", ["Start von Tellersonne,", "VectolynCloud (Okt.);", "LineFM in Flutter", "nebenbei (Nov./Dez.)"])],
+           ("2025", ["VectoBeat und neue", "UplyTech-Website"]), ("2026", ["Start von Tellersonne,", "VectolynCloud (Okt.);", "LineFM App in Flutter", "nebenbei (Nov./Dez.)"])],
 }
 TODAY = {"en": "Today", "de": "Heute"}
 
@@ -193,19 +193,19 @@ TEXT = {
             "I played football for SSC Phönix Kisdorf until programming took over my evenings. Most of my own projects started as fixes "
             "for my own problems, like a music bot for my Discord server or a script that redeploys apps when I push. "
             "Right now I am building [VectolynCloud](https://github.com/VectoDE/VectolynCloud) (since October 2026) and the "
-            "[LineFM radio app](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+            "[LineFM App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
             "My cooking app Tellersonne also runs at [tellersonne.app](https://tellersonne.app).",
         ],
         facts=[("Based in", "Itzehoe, Schleswig-Holstein, Germany"),
                ("Project", "Founder of [UplyTech](https://www.uplytech.de), a community on its way to becoming a company"),
                ("Working on", "[VectolynCloud](https://github.com/VectoDE/VectolynCloud) (since October 2026) and the "
-                            "[LineFM radio app](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+                            "[LineFM App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
                             "Tellersonne, my cooking app, runs at [tellersonne.app](https://tellersonne.app)"),
                ("Day-to-day stack", "TypeScript, Next.js, Node.js, Python, Go, Prisma, Docker, Cloudflare"),
                ("Stacks", "MEVN, MERN, MEEN and MENN, plus Electron, TypeScript, MySQL, Prisma and Tailwind CSS"),
                ("Languages", "German (native), English"),
                ("Open to", "Client projects, freelance work and a permanent position, remote, on site or hybrid. Web apps, software, APIs and Discord bots"),
-               ("Open source", "Merged iOS fix in Sentry's Dart and Flutter SDK ([#4234](https://github.com/getsentry/sentry-dart/pull/4234)), shipped in the [Sentry 10.8.0 update](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0)"),
+               ("Open source", "Merged fixes in Sentry's Dart and Flutter SDK ([all my pull requests](https://github.com/getsentry/sentry-dart/pulls?q=is%3Apr+author%3AVectoDE)), listed in the open-source section"),
                ("Private projects", "VectoDE-API (Rust API) and VectoDE-Launcher (Flutter desktop suite) - the repositories are not public"),
                ("Fun fact", "I like taking a system that grew messy and making it fast and scalable"),
                ("Contact", "UplyTech: [contact@uplytech.de](mailto:contact@uplytech.de) or [timhauke@uplytech.de](mailto:timhauke@uplytech.de). "
@@ -229,19 +229,16 @@ TEXT = {
                                "Linux servers with monitoring"),
               ("Experience", "Coding since 2017, self-taught. I have run live services of my own, from the PlayGS Minecraft network (2017 to 2019) to the live services I run today"),
               ("Proof", "{count} course certificates from Programming Hub, LinkedIn Learning and freeCodeCamp, {pdfs} of them with a PDF, public code in the repositories below, "
-                        "[VectolynCloud](https://www.bestpractices.dev/projects/16102) with the OpenSSF Best Practices badge (passing), and a merged fix in "
-                        "[Sentry's Dart and Flutter SDK](https://github.com/getsentry/sentry-dart/pull/4234), shipped in 10.8.0"),
+                        "[VectolynCloud](https://www.bestpractices.dev/projects/16102) with the OpenSSF Best Practices badge (passing), and several merged fixes in "
+                        "[Sentry's Dart and Flutter SDK](https://github.com/getsentry/sentry-dart/pulls?q=is%3Apr+author%3AVectoDE), one of them shipped in 10.8.0"),
               ("Availability", "Open to client projects and freelance work as well as a permanent position. Remote, on site or hybrid"),
               ("Location and languages", "Itzehoe, Germany · German (native), English"),
               ("Contact", "[contact@uplytech.de](mailto:contact@uplytech.de) or [LinkedIn](https://www.linkedin.com/in/tim-hauke-b3b24b2b5)")],
-        oss_intro="Fixes I sent to projects I don't maintain myself, reviewed and merged by their maintainers.",
-        oss_head=("Project", "Contribution", "Released in"),
-        oss_rows=[("[getsentry/sentry-dart](https://github.com/getsentry/sentry-dart)<br><sub>Sentry SDK for Dart and Flutter</sub>",
-                   "**fix(ios):** Added the missing nullability annotations to `SentryFlutterReplayScreenshotProvider.h`. "
-                   "The initializer's channel parameter was an untyped `id` named like its type, so Clang raised "
-                   "`-Wnullability-completeness` in every iOS and macOS target that imports the header. "
-                   "[#4234](https://github.com/getsentry/sentry-dart/pull/4234), fixes [#4232](https://github.com/getsentry/sentry-dart/issues/4232)",
-                   "[10.8.0-beta.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0-beta.0) (3 Dec 2026)<br>[10.8.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0) (10 Dec 2026)")],
+        oss_intro="Fixes I sent to projects I don't maintain myself - I contribute regularly to Sentry's Dart and Flutter SDK - reviewed and merged by their maintainers.",
+        oss_project_sub="Sentry SDK for Dart and Flutter",
+        oss_head=("Pull request", "Contribution", "Status"),
+        oss_merged="merged",
+        oss_open="open",
         smaller="Smaller tools and templates",
         smaller_head=("Project", "What it does", "Language"),
         smaller_rows=[
@@ -262,7 +259,7 @@ TEXT = {
             ("2023", "Worked through PHP, Laravel, Java, Linux, networking, Git and GraphQL. Volunteer CMO at BonToGo (Nov 2023 to Jun 2024): marketing plan and social media"),
             ("2024", "Released NodCord and built the UplyTech API. Courses on LinkedIn Learning and the freeCodeCamp Responsive Web Design certification"),
             ("2025", "ServerCommander, my portfolio, the Linux setup script and Self-Updater. Relaunched the UplyTech website, founded the esports club MitFits Gaming and shipped VectoBeat"),
-            ("2026", "Handed MitFits Gaming over to a community member, started Tellersonne and, in October, VectolynCloud. In November and December I'm building the LineFM app in Flutter on the side"),
+            ("2026", "Handed MitFits Gaming over to a community member, started Tellersonne and, in October, VectolynCloud. In November and December I'm building the LineFM App in Flutter on the side"),
         ],
         core_label="First choice on client work",
         stack_intro="Everything I have worked with, sorted by area. Icons come from skillicons.dev; anything without an icon there gets a text badge.",
@@ -302,19 +299,19 @@ TEXT = {
             "Ich habe beim SSC Phönix Kisdorf Fußball gespielt, bis das Programmieren meine Abende gefüllt hat. Die meisten meiner eigenen Projekte "
             "sind aus eigenen Problemen entstanden, etwa ein Musikbot für meinen Discord-Server oder ein Skript, das Apps nach jedem Push neu ausrollt. "
             "Aktuell baue ich [VectolynCloud](https://github.com/VectoDE/VectolynCloud) (seit Oktober 2026) und die "
-            "[LineFM-Radio-App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+            "[LineFM App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
             "Meine Koch-App Tellersonne läuft außerdem auf [tellersonne.app](https://tellersonne.app).",
         ],
         facts=[("Standort", "Itzehoe, Schleswig-Holstein"),
                ("Projekt", "Gründer von [UplyTech](https://www.uplytech.de), einer Community, die ein Unternehmen werden will"),
                ("Aktuelle Projekte", "[VectolynCloud](https://github.com/VectoDE/VectolynCloud) (seit Oktober 2026) und die "
-                                  "[LineFM-Radio-App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
+                                  "[LineFM App](https://github.com/VectoDE/linefm-radio-app) in Flutter. "
                                   "Tellersonne, meine Koch-App, läuft auf [tellersonne.app](https://tellersonne.app)"),
                ("Täglicher Stack", "TypeScript, Next.js, Node.js, Python, Go, Prisma, Docker, Cloudflare"),
                ("Stacks", "MEVN, MERN, MEEN und MENN, dazu Electron, TypeScript, MySQL, Prisma und Tailwind CSS"),
                ("Sprachen", "Deutsch (Muttersprache), Englisch"),
                ("Offen für", "Projektaufträge, Freelance und Festanstellung, remote, vor Ort oder hybrid. Web-Apps, Software, APIs und Discord-Bots"),
-               ("Open Source", "Gemergter iOS-Fix im Dart- und Flutter-SDK von Sentry ([#4234](https://github.com/getsentry/sentry-dart/pull/4234)), enthalten im [Sentry-Update 10.8.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0)"),
+               ("Open Source", "Gemergte Fixes im Dart- und Flutter-SDK von Sentry ([alle meine Pull Requests](https://github.com/getsentry/sentry-dart/pulls?q=is%3Apr+author%3AVectoDE)), aufgelistet im Open-Source-Abschnitt"),
                ("Private Projekte", "VectoDE-API (Rust-API) und VectoDE-Launcher (Flutter-Desktop-Suite) - die Repositories sind nicht öffentlich"),
                ("Fun Fact", "Ich nehme gern ein System, das unübersichtlich gewachsen ist, und mache es schnell und skalierbar"),
                ("Kontakt", "UplyTech: [contact@uplytech.de](mailto:contact@uplytech.de) oder [timhauke@uplytech.de](mailto:timhauke@uplytech.de). "
@@ -339,19 +336,16 @@ TEXT = {
               ("Erfahrung", "Ich programmiere seit 2017 und habe es mir selbst beigebracht. Ich habe eigene Dienste im Livebetrieb geführt, "
                             "vom Minecraft-Netzwerk PlayGS (2017 bis 2019) bis zu den Live-Diensten, die ich heute betreibe"),
               ("Nachweise", "{count} Kurszertifikate von Programming Hub, LinkedIn Learning und freeCodeCamp, {pdfs} davon mit PDF, öffentlicher Code in den Repositories weiter unten, "
-                            "[VectolynCloud](https://www.bestpractices.dev/projects/16102) mit dem OpenSSF-Best-Practices-Badge (Passing) und ein gemergter Fix im "
-                            "[Dart- und Flutter-SDK von Sentry](https://github.com/getsentry/sentry-dart/pull/4234), ausgeliefert in 10.8.0"),
+                            "[VectolynCloud](https://www.bestpractices.dev/projects/16102) mit dem OpenSSF-Best-Practices-Badge (Passing) und mehrere gemergte Fixes im "
+                            "[Dart- und Flutter-SDK von Sentry](https://github.com/getsentry/sentry-dart/pulls?q=is%3Apr+author%3AVectoDE), einer davon ausgeliefert in 10.8.0"),
               ("Verfügbarkeit", "Offen für Projektaufträge und Freelance sowie für eine Festanstellung. Remote, vor Ort oder hybrid"),
               ("Standort und Sprachen", "Itzehoe · Deutsch (Muttersprache), Englisch"),
               ("Kontakt", "[contact@uplytech.de](mailto:contact@uplytech.de) oder [LinkedIn](https://www.linkedin.com/in/tim-hauke-b3b24b2b5)")],
-        oss_intro="Fixes, die ich an Projekte geschickt habe, die ich nicht selbst betreue, geprüft und gemergt von deren Maintainern.",
-        oss_head=("Projekt", "Beitrag", "Veröffentlicht in"),
-        oss_rows=[("[getsentry/sentry-dart](https://github.com/getsentry/sentry-dart)<br><sub>Sentry-SDK für Dart und Flutter</sub>",
-                   "**fix(ios):** Fehlende Nullability-Annotationen in `SentryFlutterReplayScreenshotProvider.h` ergänzt. "
-                   "Der Channel-Parameter des Initializers war ein untypisiertes `id` mit dem Namen seines Typs, deshalb meldete Clang "
-                   "`-Wnullability-completeness` in jedem iOS- und macOS-Target, das den Header einbindet. "
-                   "[#4234](https://github.com/getsentry/sentry-dart/pull/4234), behebt [#4232](https://github.com/getsentry/sentry-dart/issues/4232)",
-                   "[10.8.0-beta.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0-beta.0) (03.12.2026)<br>[10.8.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0) (10.12.2026)")],
+        oss_intro="Fixes, die ich an Projekte geschickt habe, die ich nicht selbst betreue - am Dart- und Flutter-SDK von Sentry arbeite ich regelmäßig mit - geprüft und gemergt von deren Maintainern.",
+        oss_project_sub="Sentry-SDK für Dart und Flutter",
+        oss_head=("Pull Request", "Beitrag", "Status"),
+        oss_merged="gemergt",
+        oss_open="offen",
         smaller="Kleinere Tools und Vorlagen",
         smaller_head=("Projekt", "Was es macht", "Sprache"),
         smaller_rows=[
@@ -372,7 +366,7 @@ TEXT = {
             ("2023", "PHP, Laravel, Java, Linux, Netzwerke, Git und GraphQL gelernt. Ehrenamtlicher CMO bei BonToGo (Nov. 2023 bis Juni 2024): Marketingplan und Social Media"),
             ("2024", "NodCord veröffentlicht und die UplyTech-API gebaut. Kurse bei LinkedIn Learning und die Zertifizierung Responsive Web Design von freeCodeCamp"),
             ("2025", "ServerCommander, mein Portfolio, das Linux-Setup-Skript und Self-Updater. Neue UplyTech-Website, Gründung des E-Sport-Clubs MitFits Gaming und Start von VectoBeat"),
-            ("2026", "MitFits Gaming an ein Community-Mitglied übergeben und mit Tellersonne begonnen, im Oktober dann VectolynCloud. Im November und Dezember baue ich nebenbei die LineFM-App in Flutter"),
+            ("2026", "MitFits Gaming an ein Community-Mitglied übergeben und mit Tellersonne begonnen, im Oktober dann VectolynCloud. Im November und Dezember baue ich nebenbei die LineFM App in Flutter"),
         ],
         core_label="Erste Wahl bei Kundenprojekten",
         stack_intro="Alles, womit ich gearbeitet habe, nach Bereichen sortiert. Die Icons stammen von skillicons.dev; was dort kein Icon hat, bekommt ein Text-Badge.",

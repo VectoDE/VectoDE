@@ -29,12 +29,13 @@ jobs:
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
-      - name: Build SVGs
+      - name: Build SVGs and READMEs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           uv run --with fonttools==4.69.1 --with brotli==1.2.1 python .github/scripts/build_assets.py
           uv run --with fonttools==4.69.1 --with brotli==1.2.1 python .github/scripts/build_stats.py
+          python .github/scripts/build_readme.py
 
       # main is protected: no direct pushes. The update goes to one long-lived
       # branch with a single pull request that this workflow keeps updating.
@@ -46,11 +47,11 @@ jobs:
           branch="automation/profile-stats"
           title="chore: update profile stats"
           body="Automated stats update from the Update profile stats workflow. Pull requests created with GITHUB_TOKEN do not start workflows on their own, so the workflow dispatches the checks and enables auto-merge."
-          if ! git diff --quiet -- assets; then
+          if [ -n "$(git status --porcelain -- assets README.md README.de.md .github/scripts/oss-sentry.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git checkout -B "$branch"
-            git add assets
+            git add assets README.md README.de.md .github/scripts/oss-sentry.json
             git commit -m "$title"
             git push --force origin "$branch"
           fi
