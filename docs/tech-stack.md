@@ -18,8 +18,9 @@ describes the sources, the rules and how the files are (re)built.
 ## Selection rules
 
 - Only technologies that are actually used in code or confirmed by the owner.
-- Each entry is `(name, logo, evidence)`:
-  - `logo` is a Simple Icons slug (or empty when there is no logo).
+- Each entry is `(name, icon, evidence)`:
+  - `icon` is a Simple Icons slug, `devicon:<name>`/`logos:<name>` (embedded
+    official logo) or `glyph:<name>` (own glyph), see below.
   - `evidence` names the public repository where the use is visible,
     `private` when only private repositories use it, and is empty when there
     is no public code to point to.
@@ -33,19 +34,29 @@ describes the sources, the rules and how the files are (re)built.
 
 - The collection is entirely in this repository: `assets/icons/`, generated
   by `build_icons.py` - no hotlinks to skillicons.dev or shields.io.
-- Base is the CC0 path data of Simple Icons, vendored in
-  `.github/scripts/icons.json` together with the official brand colours
-  (`colors`). There is no network access at build time.
-- Icons are drawn in their official brand colour. Only where that colour has
-  less than 3:1 contrast against a theme background (`#0C1424` dark,
-  `#F7F9FC` light) is that theme's variant adapted: the logo is drawn in the
-  theme foreground colour (`#EEF3FB` dark, `#0C1424` light) instead - for
-  example GitHub's black logo on the dark theme. `build_icons.py` prints the
-  complete adapted lists; on 2026-12-22 that was 104 entries on the dark
-  theme and 95 on the light theme.
-- Where no logo exists, a uniform monogram badge is drawn in the theme
-  foreground colour.
-- Uniform grid: 24x24 viewBox, same size for every icon.
+- Sources, vendored in `.github/scripts/icons.json` (no network access at
+  build time):
+  - Simple Icons path data and official brand colours (CC0) for most entries.
+  - Devicon (MIT) and Iconify Logos (CC0) SVGs, embedded unchanged, for
+    entries that Simple Icons does not cover (`devicon:<name>`,
+    `logos:<name>` in tech.py).
+  - Own glyphs from `glyphs.py` (`glyph:<name>`) where no official logo
+    exists. Each glyph represents the purpose (template, database, shield,
+    wave, gamepad, ...). There are no letter-only badges.
+- Icons keep their official brand colours. Only where a Simple Icons colour
+  has less than 3:1 contrast against a theme background (`#0C1424` dark,
+  `#F7F9FC` light) is that theme's variant drawn in the theme foreground
+  colour (`#EEF3FB` dark, `#0C1424` light) instead - for example GitHub's
+  black logo on the dark theme. `build_icons.py` prints the complete adapted
+  lists; on 2026-12-22 that was 104 entries on the dark theme and 93 on the
+  light theme.
+- Embedded official SVGs keep their own colours; `currentColor` is replaced
+  with the theme foreground colour.
+- Tooltips: every image carries `alt` and `title` with its name. GitHub keeps
+  `title` on `<img>` but strips `<abbr>`, so the name appears on hover; the
+  text list under "All entries as text" doubles as a legend.
+- Uniform grid: every file uses a 24x24 viewBox; embedded logos are scaled
+  and centred into it.
 - Naming convention: `assets/icons/<slug>-dark.svg` and
   `<slug>-light.svg`, where the slug is the kebab-case technology name
   (`C++ (basics)` becomes `c-plus-plus-basics`, see `slug()` in
@@ -55,7 +66,7 @@ describes the sources, the rules and how the files are (re)built.
 
 ```bash
 python .github/scripts/build_icons.py     # assets/icons/ from tech.py + icons.json
-python .github/scripts/check_tech.py      # completeness, orphans and logo mapping (offline)
+python .github/scripts/check_tech.py      # completeness, orphans and icon sources (offline)
 python .github/scripts/build_readme.py    # README.md and README.de.md
 ```
 
