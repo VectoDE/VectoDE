@@ -10,8 +10,7 @@ on:
       - ".github/scripts/**"
       - ".github/workflows/stats.yml"
 
-permissions:
-  contents: read
+permissions: {}
 
 concurrency:
   group: profile-stats
@@ -20,8 +19,11 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: write
+      pull-requests: write
+      actions: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -31,13 +33,32 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          uv run --with fonttools --with brotli python .github/scripts/build_assets.py
-          uv run --with fonttools --with brotli python .github/scripts/build_stats.py
+          uv run --with fonttools==4.69.1 --with brotli==1.2.1 python .github/scripts/build_assets.py
+          uv run --with fonttools==4.69.1 --with brotli==1.2.1 python .github/scripts/build_stats.py
 
-      - name: Commit changes
+      # main is protected: no direct pushes. The update goes to one long-lived
+      # branch with a single pull request that this workflow keeps updating.
+      - name: Open or update the stats pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
+          if git diff --quiet -- assets; then
+            echo "No asset changes."
+            exit 0
+          fi
+          branch="automation/profile-stats"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
           git add assets
-          git diff --cached --quiet || git commit -m "Update profile stats"
-          git push
+          git commit -m "chore: update profile stats"
+          git push --force origin "$branch"
+          if [ "$(gh pr list --head "$branch" --state open --json number --jq 'length')" = "0" ]; then
+            gh pr create --base main --head "$branch" \
+              --title "chore: update profile stats" \
+              --body "Automated stats update from the Update profile stats workflow. Pull requests created with GITHUB_TOKEN do not start workflows on their own, so the workflow dispatches the checks and enables auto-merge."
+          fi
+          gh workflow run codeql.yml --ref "$branch"
+          gh workflow run checks.yml --ref "$branch"
+          gh pr merge "$branch" --auto --squash
