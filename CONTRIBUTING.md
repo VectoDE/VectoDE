@@ -20,6 +20,11 @@ hand.
   `python .github/scripts/check_tech.py` (skillicons ids and Simple Icons
   slugs) and `python .github/scripts/check_links.py` (external links and local
   references in the documentation)
+- The open-source contributions in the README come from
+  `.github/scripts/oss.py`: it fetches your pull requests and releases of
+  `getsentry/sentry-dart` from the GitHub API and caches the result in
+  `oss-sentry.json`. The stats workflow refreshes it daily; without `GH_TOKEN`
+  the script falls back to the cache.
 
 The output is reproducible: the READMEs are pure text generation, and the
 assets are byte-identical between runs because the font subset uses a fixed

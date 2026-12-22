@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="650" viewBox="0 0 1280 650" role="img" aria-labelledby="title desc">
   <title id="title">Tim Hauke (VectoDE)</title>
-  <desc id="desc">Tim Hauke, Gründer von UplyTech und Full-Stack-Entwickler aus Itzehoe. Aktuelles Projekt: VectolynCloud &amp; LineFM.</desc>
+  <desc id="desc">Tim Hauke, Gründer von UplyTech und Full-Stack-Entwickler aus Itzehoe. Aktuelles Projekt: VectolynCloud, LineFM App &amp; Tellersonne.</desc>
   <defs>
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1B2B4B" flood-opacity=".12"/></filter>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse" x="24" y="80"><circle cx="1" cy="1" r="1" fill="#D3DCE9"/></pattern>
@@ -151,6 +151,6 @@
 <rect x="952" y="480" width="268" height="40" rx="9" fill="#EEF2F8" stroke="#D9E1EC"/>
 <circle class="live" cx="971" cy="500" r="4.5" fill="#14955A"/><circle cx="971" cy="500" r="4.5" fill="#14955A"/>
 <!-- STATUS: change the text in the next line -->
-<text x="988" y="505.5" font-family="HeroSans, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#0C1424" text-anchor="start">VectolynCloud &amp; LineFM</text>
+<text x="988" y="505.5" font-family="HeroSans, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.444921316165951" font-weight="400" fill="#0C1424" text-anchor="start">VectolynCloud, LineFM App &amp; Tellersonne</text>
   </g><rect x=".5" y=".5" width="1243" height="613" rx="17.5" fill="none" stroke="#D5DEEA"/><rect x="1" y="1" width="1242" height="40" rx="17" fill="url(#sheen)" pointer-events="none"/></g>
 </svg>

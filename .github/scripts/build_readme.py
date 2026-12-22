@@ -13,6 +13,8 @@ from pathlib import Path
 from urllib.parse import quote
 
 from content import BADGES, CERTS, ISSUERS, LI_CERTS, LINKS, PROJECTS, SECTIONS, SOCIAL, SUPPORT, TEXT
+from oss import REPO as OSS_REPO
+from oss import load as oss_contributions
 from tech import BADGE_BG, BADGE_FG, CATEGORIES, CORE, LOGOS, NAMES_DE
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -21,7 +23,7 @@ FILES = {unicodedata.normalize("NFC", f.name): f.name for f in CERT_DIR.iterdir(
 OUTPUT = {"en": "README.md", "de": "README.de.md"}
 ALT_PREFIX = {"web": "Website", "linkedin": "LinkedIn", "discord": "Discord"}
 LIVE_SITES = [("Tellersonne", "https://tellersonne.app"), ("VectolynCloud", "https://vectode.github.io/VectolynCloud/"),
-              ("LineFM", "https://vectode.github.io/linefm-radio-app/"), ("ID-Generator", "https://vectode.github.io/ID-Generator/"),
+              ("LineFM App", "https://vectode.github.io/linefm-radio-app/"), ("ID-Generator", "https://vectode.github.io/ID-Generator/"),
               ("Self-Updater", "https://vectode.github.io/Self-Updater/"), ("UplyTech", "https://www.uplytech.de")]
 
 
@@ -187,9 +189,19 @@ def build(lang):
     parts += [f"| [{p}](https://github.com/VectoDE/{p}) | {d} | {lang_ or '-'} |" for p, d, lang_ in tx["smaller_rows"]]
     parts += ["\n</details>", ""]
 
-    parts += [section("oss", lang), "", tx["oss_intro"], ""]
+    parts += [section("oss", lang), "", tx["oss_intro"], "",
+              f'<b>[{OSS_REPO}](https://github.com/{OSS_REPO})</b> <sub>{tx["oss_project_sub"]}</sub>', ""]
+    contributions = sorted(oss_contributions(), key=lambda c: (c["state"] != "merged", c["number"]))
+    rows = []
+    for contribution in contributions:
+        status = tx["oss_merged"] if contribution["state"] == "merged" else tx["oss_open"]
+        release = contribution.get("release")
+        if release:
+            status += f' · [{release["tag"]}]({release["url"]})'
+        rows.append((f'[#{contribution["number"]}]({contribution["url"]})',
+                     contribution["title"].replace("|", "\\|"), status))
     parts += [html_table([(f"<b>{h}</b>" for h in tx["oss_head"])] +
-                         [tuple(md_inline(c) for c in row) for row in tx["oss_rows"]]), ""]
+                         [tuple(md_inline(c) for c in row) for row in rows]), ""]
 
     parts += [section("timeline", lang), "", asset("timeline", timeline_alt(tx), lang), ""]
     parts += [f"<details>\n<summary>{tx['timeline_text']}</summary>\n", "| | |", "| --- | --- |"]
