@@ -34,10 +34,18 @@ describes the sources, the rules and how the files are (re)built.
 - The collection is entirely in this repository: `assets/icons/`, generated
   by `build_icons.py` - no hotlinks to skillicons.dev or shields.io.
 - Base is the CC0 path data of Simple Icons, vendored in
-  `.github/scripts/icons.json` (no network access at build time). Where no
-  logo exists, a uniform monogram badge is drawn instead.
-- Uniform grid: 24x24 viewBox, one colour per theme (`#EEF3FB` dark,
-  `#0C1424` light), the monogram with the same stroke width and circle.
+  `.github/scripts/icons.json` together with the official brand colours
+  (`colors`). There is no network access at build time.
+- Icons are drawn in their official brand colour. Only where that colour has
+  less than 3:1 contrast against a theme background (`#0C1424` dark,
+  `#F7F9FC` light) is that theme's variant adapted: the logo is drawn in the
+  theme foreground colour (`#EEF3FB` dark, `#0C1424` light) instead - for
+  example GitHub's black logo on the dark theme. `build_icons.py` prints the
+  complete adapted lists; on 2026-12-22 that was 104 entries on the dark
+  theme and 95 on the light theme.
+- Where no logo exists, a uniform monogram badge is drawn in the theme
+  foreground colour.
+- Uniform grid: 24x24 viewBox, same size for every icon.
 - Naming convention: `assets/icons/<slug>-dark.svg` and
   `<slug>-light.svg`, where the slug is the kebab-case technology name
   (`C++ (basics)` becomes `c-plus-plus-basics`, see `slug()` in
