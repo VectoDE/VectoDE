@@ -66,8 +66,11 @@ jobs:
           fi
           # Workflow runs started by GITHUB_TOKEN wait for an approval first.
           # They appear a few seconds after the pull request, so poll for them,
-          # approve them and let auto-merge finish the job.
+          # approve them and let auto-merge finish the job. Runs of several
+          # workflows can appear at different times, so only stop after the
+          # list stayed empty for a few polls.
           approved=0
+          empty=0
           for _ in $(seq 1 12); do
             pending=$(gh run list --branch "$branch" --event pull_request --json databaseId,conclusion \
               --jq '.[] | select(.conclusion == "action_required") | .databaseId')
@@ -76,8 +79,10 @@ jobs:
                 gh api -X POST "repos/$REPO/actions/runs/$id/approve" || true
               done
               approved=1
+              empty=0
             elif [ "$approved" = 1 ]; then
-              break
+              empty=$((empty + 1))
+              [ "$empty" -ge 3 ] && break
             fi
             sleep 10
           done
