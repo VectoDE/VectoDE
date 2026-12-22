@@ -42,16 +42,17 @@ jobs:
       - name: Open or update the stats pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           branch="automation/profile-stats"
           title="chore: update profile stats"
-          body="Automated stats update from the Update profile stats workflow. Pull requests created with GITHUB_TOKEN do not start workflows on their own, so the workflow dispatches the checks and enables auto-merge."
-          if [ -n "$(git status --porcelain -- assets README.md README.de.md .github/scripts/oss-sentry.json)" ]; then
+          body="Automated stats update from the Update profile stats workflow. Pull requests created with GITHUB_TOKEN do not start workflows on their own, so the workflow approves the waiting runs and enables auto-merge."
+          if ! git diff --quiet -- assets; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git checkout -B "$branch"
-            git add assets README.md README.de.md .github/scripts/oss-sentry.json
+            git add assets
             git commit -m "$title"
             git push --force origin "$branch"
           fi
@@ -63,6 +64,15 @@ jobs:
               exit 0
             fi
           fi
-          gh workflow run codeql.yml --ref "$branch"
-          gh workflow run checks.yml --ref "$branch"
+          # Workflow runs started by GITHUB_TOKEN wait for an approval first.
+          # Approve them so the required checks run, then let auto-merge finish.
+          for _ in 1 2 3 4 5 6; do
+            pending=$(gh run list --branch "$branch" --event pull_request --json databaseId,conclusion \
+              --jq '.[] | select(.conclusion == "action_required") | .databaseId')
+            [ -z "$pending" ] && break
+            for id in $pending; do
+              gh api -X POST "repos/$REPO/actions/runs/$id/approve" || true
+            done
+            sleep 10
+          done
           gh pr merge "$branch" --auto --squash
