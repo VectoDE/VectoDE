@@ -43,21 +43,24 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          if git diff --quiet -- assets; then
-            echo "No asset changes."
-            exit 0
-          fi
           branch="automation/profile-stats"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$branch"
-          git add assets
-          git commit -m "chore: update profile stats"
-          git push --force origin "$branch"
+          title="chore: update profile stats"
+          body="Automated stats update from the Update profile stats workflow. Pull requests created with GITHUB_TOKEN do not start workflows on their own, so the workflow dispatches the checks and enables auto-merge."
+          if ! git diff --quiet -- assets; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git checkout -B "$branch"
+            git add assets
+            git commit -m "$title"
+            git push --force origin "$branch"
+          fi
           if [ "$(gh pr list --head "$branch" --state open --json number --jq 'length')" = "0" ]; then
-            gh pr create --base main --head "$branch" \
-              --title "chore: update profile stats" \
-              --body "Automated stats update from the Update profile stats workflow. Pull requests created with GITHUB_TOKEN do not start workflows on their own, so the workflow dispatches the checks and enables auto-merge."
+            if git ls-remote --exit-code --heads origin "$branch" > /dev/null 2>&1; then
+              gh pr create --base main --head "$branch" --title "$title" --body "$body"
+            else
+              echo "No stats changes and no branch to merge."
+              exit 0
+            fi
           fi
           gh workflow run codeql.yml --ref "$branch"
           gh workflow run checks.yml --ref "$branch"
