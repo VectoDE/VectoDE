@@ -20,7 +20,9 @@ CERT_DIR = ROOT / "certificates"
 FILES = {unicodedata.normalize("NFC", f.name): f.name for f in CERT_DIR.iterdir()}
 OUTPUT = {"en": "README.md", "de": "README.de.md"}
 ALT_PREFIX = {"web": "Website", "linkedin": "LinkedIn", "discord": "Discord"}
-LIVE_SITES = [("Tellersonne", "https://tellersonne.app"), ("UplyTech", "https://www.uplytech.de")]
+LIVE_SITES = [("Tellersonne", "https://tellersonne.app"), ("VectolynCloud", "https://vectode.github.io/VectolynCloud/"),
+              ("LineFM", "https://vectode.github.io/linefm-radio-app/"), ("ID-Generator", "https://vectode.github.io/ID-Generator/"),
+              ("Self-Updater", "https://vectode.github.io/Self-Updater/"), ("UplyTech", "https://www.uplytech.de")]
 
 
 def picture(dark, light, alt, width: str | None = "100%", href=None):

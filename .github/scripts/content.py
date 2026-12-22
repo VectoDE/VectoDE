@@ -76,6 +76,11 @@ PROJECTS = [
      {"en": "A calm cooking app for iOS, Android and tablets, with public recipe pages and a web admin panel. No ads, no third-party analytics.",
       "de": "Eine ruhige Koch-App für iOS, Android und Tablets, mit öffentlichen Rezeptseiten und Web-Adminbereich. Keine Werbung, keine Drittanbieter-Analyse."},
      ["TypeScript", "Cloudflare", "iOS", "Android"]),
+    ("vectobeat", "VectoBeat", "https://github.com/UplyTech/VectoBeat", "wave",
+     {"en": "Continued at UplyTech", "de": "Weitergeführt bei UplyTech"},
+     {"en": "Discord music bot with Lavalink v4 audio, playlists, fast queue handling and a dynamic equalizer, plus a Next.js control panel. Moved to the UplyTech organisation and is being continued there.",
+      "de": "Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel. In die UplyTech-Organisation gewechselt und wird dort weitergeführt."},
+     ["Python", "discord.py", "Lavalink", "Next.js"]),
     ("nodcord", "NodCord", "https://github.com/VectoDE/NodCord", "nodes",
      {"en": "Open source", "de": "Open Source"},
      {"en": "An Express API with a built-in Discord bot and dashboard. Your frontend runs inside the API or on its own.",
@@ -121,6 +126,11 @@ PROJECTS = [
      {"en": "Research notebook in the style of NotebookLM: hybrid search over your own sources, running as one Cloudflare Worker with D1 and R2.",
       "de": "Recherche-Notizbuch nach dem Vorbild von NotebookLM: hybride Suche über eigene Quellen, läuft als ein Cloudflare Worker mit D1 und R2."},
      ["TypeScript", "Hono", "Cloudflare"]),
+    ("lifeverse", "LifeVerse", "https://github.com/VectoDE/LifeVerse", "orbit",
+     {"en": "Planned for the future", "de": "Für die Zukunft geplant"},
+     {"en": "Concept for an open-world life simulator with a dynamic story, AI-driven characters and multiplayer. Planned as a future project.",
+      "de": "Konzept für eine Open-World-Lebenssimulation mit dynamischer Story, KI-gesteuerten Figuren und Mehrspieler-Modus. Als Zukunftsprojekt geplant."},
+     ["Game design", "Multiplayer"]),
 ]
 
 TIMELINE = {
@@ -196,6 +206,7 @@ TEXT = {
                ("Languages", "German (native), English"),
                ("Open to", "Client projects, freelance work and a permanent position, remote, on site or hybrid. Web apps, software, APIs and Discord bots"),
                ("Open source", "Merged iOS fix in Sentry's Dart and Flutter SDK ([#4234](https://github.com/getsentry/sentry-dart/pull/4234)), shipped in the [Sentry 10.8.0 update](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0)"),
+               ("Private projects", "VectoDE-API (Rust API) and VectoDE-Launcher (Flutter desktop suite) - the repositories are not public"),
                ("Fun fact", "I like taking a system that grew messy and making it fast and scalable"),
                ("Contact", "UplyTech: [contact@uplytech.de](mailto:contact@uplytech.de) or [timhauke@uplytech.de](mailto:timhauke@uplytech.de). "
                            "Personal, not UplyTech: [timhauke99@gmail.com](mailto:timhauke99@gmail.com)")],
@@ -304,6 +315,7 @@ TEXT = {
                ("Sprachen", "Deutsch (Muttersprache), Englisch"),
                ("Offen für", "Projektaufträge, Freelance und Festanstellung, remote, vor Ort oder hybrid. Web-Apps, Software, APIs und Discord-Bots"),
                ("Open Source", "Gemergter iOS-Fix im Dart- und Flutter-SDK von Sentry ([#4234](https://github.com/getsentry/sentry-dart/pull/4234)), enthalten im [Sentry-Update 10.8.0](https://github.com/getsentry/sentry-dart/releases/tag/10.8.0)"),
+               ("Private Projekte", "VectoDE-API (Rust-API) und VectoDE-Launcher (Flutter-Desktop-Suite) - die Repositories sind nicht öffentlich"),
                ("Fun Fact", "Ich nehme gern ein System, das unübersichtlich gewachsen ist, und mache es schnell und skalierbar"),
                ("Kontakt", "UplyTech: [contact@uplytech.de](mailto:contact@uplytech.de) oder [timhauke@uplytech.de](mailto:timhauke@uplytech.de). "
                            "Privat, nicht UplyTech: [timhauke99@gmail.com](mailto:timhauke99@gmail.com)")],
