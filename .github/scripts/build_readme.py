@@ -32,7 +32,7 @@ def picture(dark, light, alt, width: str | None = "100%", href=None):
     size = f' width="{width}"' if width else ""
     img = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{dark}">'
            f'<source media="(prefers-color-scheme: light)" srcset="{light}">'
-           f'<img alt="{alt}" src="{light}"{size}></picture>')
+           f'<img alt="{alt}" title="{alt}" src="{light}"{size}></picture>')
     return f'<a href="{href}">{img}</a>' if href else img
 
 
