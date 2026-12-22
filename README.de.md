@@ -65,7 +65,7 @@ Du willst mich einstellen oder ein Projekt gemeinsam starten? Hier steht, was du
 
 <p align="center">
   <a href="https://tellersonne.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tellersonne-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tellersonne-de-light.svg"><img alt="Tellersonne: Live auf tellersonne.app" src="assets/card-tellersonne-de-light.svg" width="49%"></picture></a>
-  <a href="https://vectobeat.uplytech.de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vectobeat-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vectobeat-de-light.svg"><img alt="VectoBeat: Im Dezember 2026 archiviert" src="assets/card-vectobeat-de-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/VectoDE/VectoBeat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vectobeat-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vectobeat-de-light.svg"><img alt="VectoBeat: Im Dezember 2026 archiviert" src="assets/card-vectobeat-de-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/VectoDE/NodCord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nodcord-de-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-nodcord-de-light.svg"><img alt="NodCord: Open Source" src="assets/card-nodcord-de-light.svg" width="49%"></picture></a>
@@ -90,7 +90,7 @@ Du willst mich einstellen oder ein Projekt gemeinsam starten? Hier steht, was du
 Alle Projekte in einem Satz:
 
 - [Tellersonne](https://tellersonne.app): Eine ruhige Koch-App für iOS, Android und Tablets, mit öffentlichen Rezeptseiten und Web-Adminbereich. Keine Werbung, keine Drittanbieter-Analyse.
-- [VectoBeat](https://vectobeat.uplytech.de): Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel. Repository archiviert.
+- [VectoBeat](https://github.com/VectoDE/VectoBeat): Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel. Repository archiviert.
 - [NodCord](https://github.com/VectoDE/NodCord): Eine Express-API mit eingebautem Discord-Bot und Dashboard. Dein Frontend läuft in der API oder eigenständig.
 - [ServerCommander](https://github.com/VectoDE/ServerCommander): Ein modulares Kommandozeilen-Tool, mit dem du lokale und entfernte Server per SSH, FTP und mehr verwaltest.
 - [Self-Updater](https://github.com/VectoDE/Self-Updater): Beobachtet ein GitHub- oder GitLab-Repository und aktualisiert deine App unter PM2 oder Docker, sobald etwas Neues kommt.
