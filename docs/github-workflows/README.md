@@ -16,9 +16,9 @@ pull request on the long-lived `automation/profile-stats` branch as
 `github-actions[bot]`. It never pushes to `main`: the branch is protected.
 
 Pull requests created with `GITHUB_TOKEN` do not start workflows on their own,
-so the job also dispatches CodeQL and Checks for the branch and enables
-auto-merge. If a dispatch fails, the pull request can still be merged by the
-owner (admin bypass on pull requests).
+so the job approves the waiting pull request runs and enables auto-merge. If
+the approval fails, the pull request can still be merged by the owner (admin
+bypass on pull requests).
 
 ### `checks.yml` - Checks
 
