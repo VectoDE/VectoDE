@@ -9,10 +9,32 @@ mirrors `gh api repos/VectoDE/VectoDE/actions/workflows`.
 
 Runs daily (04:17 UTC), on push to `main` when `.github/scripts/**` or the
 workflow itself changes, and manually. Regenerates the card, hero and stats
-SVGs in `assets/` with the Python scripts and commits the result directly to
-`main` as `github-actions[bot]`. Because of that direct commit, the `main`
-ruleset only protects against deletion and force-pushes (plus linear
-history); it does not require pull requests yet (see issue #12).
+SVGs in `assets/` with the Python scripts (font tooling pinned) and opens or
+updates the pull request on the long-lived `automation/profile-stats` branch
+as `github-actions[bot]`. It never pushes to `main`: the branch is protected.
+
+Pull requests created with `GITHUB_TOKEN` do not start workflows on their own,
+so the job also dispatches CodeQL and Checks for the branch and enables
+auto-merge. If a dispatch fails, the pull request can still be merged by the
+owner (admin bypass on pull requests).
+
+### `checks.yml` - Checks
+
+Runs on push to `main`, on pull requests against `main` and manually. Two
+jobs:
+
+- **Tech check**: verifies every skillicons id and Simple Icons slug in
+  `tech.py` with `check_tech.py`.
+- **Link check**: verifies every external URL and local reference in the
+  Markdown documentation with `check_links.py`. Dead links fail, servers that
+  block bots are warnings.
+
+### `codeql.yml` - CodeQL
+
+Runs on push to `main`, on pull requests against `main`, weekly (Wednesday
+12:45 UTC) and manually (used by `stats.yml`). Analyzes the workflow files
+(`actions`) and the Python scripts (`python`) with the `security-extended`
+query suite and uploads the results to code scanning.
 
 ### `branch-cleanup.yml` - Branch Cleanup
 
@@ -30,12 +52,28 @@ issue must not contain unchecked task-list items. If it does, the guard
 reopens it and comments with the remaining items. Pull requests and
 checkboxes inside fenced code blocks are ignored.
 
-### `codeql.yml` - CodeQL
+## Branch ruleset `main`
 
-Runs on push to `main`, on pull requests against `main` and weekly
-(Wednesday 12:45 UTC). Analyzes the workflow files (`actions`) and the
-Python scripts (`python`) with the `security-extended` query suite and
-uploads the results to code scanning.
+`main` is protected: no deletion, no force-push, linear history, pull
+requests required, and the checks `Tech check`, `Link check`,
+`Analyze (actions)` and `Analyze (python)` must pass. The owner role may
+bypass the rules for pull requests only (needed for automated stats pull
+requests), never for direct pushes.
+
+## Discussions and wiki
+
+- Discussions are enabled with the default categories (Announcements,
+  General, Ideas, Polls, Q&A, Show and tell).
+- The wiki is enabled. GitHub creates the wiki repository only after the
+  first page was created in the web UI; the prepared pages are in
+  [`docs/wiki`](../wiki).
+
+## Security settings
+
+- Secret scanning and push protection are enabled (free for public
+  repositories).
+- Validity checks and non-provider patterns are not enabled: they need the
+  paid GitHub Secret Protection plan.
 
 ## Dependabot
 

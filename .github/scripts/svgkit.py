@@ -111,6 +111,9 @@ def font_face():
         options.flavor = "woff2"  # type: ignore[assignment]
         options.layout_features = ["kern", "liga"]
         font = TTFont(FONTS / "Onest-Regular.ttf")
+        # Fester Zeitstempel: sonst schreibt head.modified die aktuelle Zeit in die
+        # WOFF2-Datei und jedes Asset wird bei jedem Lauf anders (nicht reproduzierbar).
+        font.recalcTimestamp = False
         sub = subset.Subsetter(options)
         sub.populate(unicodes=[*range(0x20, 0x7F), *range(0xA0, 0x100), 0x2013, 0x2014, 0x2019,
                                0x201C, 0x201D, 0x201E, 0x2022, 0x2026, 0x20AC, 0x2192])
