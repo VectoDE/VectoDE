@@ -65,14 +65,20 @@ jobs:
             fi
           fi
           # Workflow runs started by GITHUB_TOKEN wait for an approval first.
-          # Approve them so the required checks run, then let auto-merge finish.
-          for _ in 1 2 3 4 5 6; do
+          # They appear a few seconds after the pull request, so poll for them,
+          # approve them and let auto-merge finish the job.
+          approved=0
+          for _ in $(seq 1 12); do
             pending=$(gh run list --branch "$branch" --event pull_request --json databaseId,conclusion \
               --jq '.[] | select(.conclusion == "action_required") | .databaseId')
-            [ -z "$pending" ] && break
-            for id in $pending; do
-              gh api -X POST "repos/$REPO/actions/runs/$id/approve" || true
-            done
+            if [ -n "$pending" ]; then
+              for id in $pending; do
+                gh api -X POST "repos/$REPO/actions/runs/$id/approve" || true
+              done
+              approved=1
+            elif [ "$approved" = 1 ]; then
+              break
+            fi
             sleep 10
           done
           gh pr merge "$branch" --auto --squash
