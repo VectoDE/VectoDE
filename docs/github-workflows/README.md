@@ -25,8 +25,9 @@ owner (admin bypass on pull requests).
 Runs on push to `main`, on pull requests against `main` and manually. Two
 jobs:
 
-- **Tech check**: verifies every skillicons id and Simple Icons slug in
-  `tech.py` with `check_tech.py`.
+- **Tech check**: verifies the generated icon set in `assets/icons/` against
+  `tech.py` and `icons.json` with `check_tech.py` (offline: completeness,
+  orphaned files, logo mapping).
 - **Link check**: verifies every external URL and local reference in the
   Markdown documentation with `check_links.py`. Dead links fail, servers that
   block bots are warnings.

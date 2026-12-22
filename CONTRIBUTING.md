@@ -14,12 +14,14 @@ assets are drawn by `.github/scripts/build_assets.py`. `README.md`,
 hand.
 
 - Regenerate the READMEs: `python .github/scripts/build_readme.py`
+- Regenerate the tech icons: `python .github/scripts/build_icons.py`
 - Regenerate the assets (pinned versions, same as `stats.yml`):
   `uv run --with fonttools==4.69.1 --with brotli==1.2.1 python .github/scripts/build_assets.py`
 - Check before opening a pull request:
-  `python .github/scripts/check_tech.py` (skillicons ids and Simple Icons
-  slugs) and `python .github/scripts/check_links.py` (external links and local
-  references in the documentation)
+  `python .github/scripts/check_tech.py` (tech icons: completeness and logo
+  mapping) and `python .github/scripts/check_links.py` (external links and
+  local references in the documentation). Sources and rules for the stack are
+  in `docs/tech-stack.md`.
 - The open-source contributions in the README come from
   `.github/scripts/oss.py`: it fetches your pull requests and releases of
   `getsentry/sentry-dart` from the GitHub API and caches the result in

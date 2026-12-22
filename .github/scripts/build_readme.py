@@ -12,10 +12,11 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import quote
 
+from build_icons import slug as icon_slug
 from content import BADGES, CERTS, ISSUERS, LI_CERTS, LINKS, PROJECTS, SECTIONS, SOCIAL, SUPPORT, TEXT
 from oss import REPO as OSS_REPO
 from oss import load as oss_contributions
-from tech import BADGE_BG, BADGE_FG, CATEGORIES, CORE, LOGOS, NAMES_DE
+from tech import CATEGORIES, CORE, NAMES_DE
 
 ROOT = Path(__file__).resolve().parents[2]
 CERT_DIR = ROOT / "certificates"
@@ -107,14 +108,10 @@ def cert_tables(lang):
     return "\n".join(out)
 
 
-def shield(name, theme):
-    """Text badge in the colours of the skillicons tiles, with a Simple Icons logo when one exists."""
-    text = quote(name.replace("-", "--").replace("_", "__"), safe="")
-    url = f"https://img.shields.io/badge/{text}-{BADGE_BG[theme]}?style=for-the-badge"
-    slug = LOGOS.get(name)
-    if slug:
-        url += f"&logo={quote(slug)}&logoColor={BADGE_FG[theme]}"
-    return url
+def tech_icon(name):
+    """One technology as a theme-aware picture of our own monochrome icon."""
+    slug = icon_slug(name)
+    return picture(f"assets/icons/{slug}-dark.svg", f"assets/icons/{slug}-light.svg", name, None)
 
 
 def evidence(ev, tx):
@@ -132,14 +129,8 @@ def stack(lang):
     out = [tx["stack_intro"], "", f"**{tx['core_label']}:** " + " · ".join(CORE), ""]
     rows = []
     for _key, label, items in CATEGORIES:
-        with_icon = [(n, i) for n, i, _ in items if i]
-        icons = ""
-        if with_icon:
-            # a plain comma would split the srcset into several candidates, so it is encoded
-            base = f"https://skillicons.dev/icons?i={'%2C'.join(i for _, i in with_icon)}&perline=13&theme="
-            icons = picture(base + "dark", base + "light", ", ".join(n for n, _ in with_icon), None)
-        badges = " ".join(picture(shield(n, "dark"), shield(n, "light"), n, None) for n, i, _ in items if not i)
-        rows.append((f"<b>{label[lang]}</b>", "<br>".join(x for x in (icons, badges) if x)))
+        icons = " ".join(tech_icon(name) for name, _logo, _ev in items)
+        rows.append((f"<b>{label[lang]}</b>", icons))
     out += [html_table(rows), ""]
     out += [f"<details>\n<summary><b>{tx['stack_details'].format(count=count)}</b></summary>\n", tx["stack_legend"], ""]
     for _key, label, items in CATEGORIES:
