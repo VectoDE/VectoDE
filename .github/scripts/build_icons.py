@@ -51,7 +51,8 @@ def contrast(first, second):
 
 
 def svg(body):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">{body}</svg>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+            f'viewBox="0 0 24 24" width="24" height="24">{body}</svg>')
 
 
 def logo_icon(path, color):
