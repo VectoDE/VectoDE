@@ -31,8 +31,8 @@ hand.
 The output is reproducible: the READMEs are pure text generation, and the
 assets are byte-identical between runs because the font subset uses a fixed
 timestamp and the font tooling is pinned. The daily `stats.yml` workflow
-regenerates the stats SVGs from the GitHub API and opens a pull request with
-the result instead of pushing to `main`.
+regenerates the stats SVGs from the GitHub API and pushes the result directly
+to `main` with a deploy key (a ruleset bypass actor for this automation only).
 
 ## Rules
 

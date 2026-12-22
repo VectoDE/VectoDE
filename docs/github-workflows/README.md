@@ -11,14 +11,11 @@ Runs daily (04:17 UTC), on push to `main` when `.github/scripts/**` or the
 workflow itself changes, and manually. Regenerates the card, hero and stats
 SVGs in `assets/` with the Python scripts (font tooling pinned), regenerates
 the READMEs (the open-source contributions are fetched from the GitHub API
-and cached in `.github/scripts/oss-sentry.json`), and opens or updates the
-pull request on the long-lived `automation/profile-stats` branch as
-`github-actions[bot]`. It never pushes to `main`: the branch is protected.
-
-Pull requests created with `GITHUB_TOKEN` do not start workflows on their own,
-so the job approves the waiting pull request runs and enables auto-merge. If
-the approval fails, the pull request can still be merged by the owner (admin
-bypass on pull requests).
+and cached in `.github/scripts/oss-sentry.json`), and commits the result
+directly to `main` as `github-actions[bot]`. `main` is protected for people
+(pull request, required checks); this automation pushes with the deploy key
+"profile-stats automation", which the owner made a ruleset bypass actor on
+purpose, so it never creates a branch or a pull request.
 
 ### `checks.yml` - Checks
 
@@ -59,9 +56,9 @@ checkboxes inside fenced code blocks are ignored.
 
 `main` is protected: no deletion, no force-push, linear history, pull
 requests required, and the checks `Tech check`, `Link check`,
-`Analyze (actions)` and `Analyze (python)` must pass. The owner role may
-bypass the rules for pull requests only (needed for automated stats pull
-requests), never for direct pushes.
+`Analyze (actions)` and `Analyze (python)` must pass. Two bypass actors are
+configured: the deploy key "profile-stats automation" (always, for the stats
+automation) and the owner role (pull requests only).
 
 ## Discussions and wiki
 
