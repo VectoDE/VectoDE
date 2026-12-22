@@ -32,6 +32,7 @@ My first contact with computers and tech came in 2014, and my first Minecraft pr
   <tr><td><b>Languages</b></td><td>German (native), English</td></tr>
   <tr><td><b>Open to</b></td><td>Client projects, freelance work and a permanent position, remote, on site or hybrid. Web apps, software, APIs and Discord bots</td></tr>
   <tr><td><b>Open source</b></td><td>Merged iOS fix in Sentry's Dart and Flutter SDK (<a href="https://github.com/getsentry/sentry-dart/pull/4234">#4234</a>), shipped in the <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.8.0">Sentry 10.8.0 update</a></td></tr>
+  <tr><td><b>Private projects</b></td><td>VectoDE-API (Rust API) and VectoDE-Launcher (Flutter desktop suite) - the repositories are not public</td></tr>
   <tr><td><b>Fun fact</b></td><td>I like taking a system that grew messy and making it fast and scalable</td></tr>
   <tr><td><b>Contact</b></td><td>UplyTech: <a href="mailto:contact@uplytech.de">contact@uplytech.de</a> or <a href="mailto:timhauke@uplytech.de">timhauke@uplytech.de</a>. Personal, not UplyTech: <a href="mailto:timhauke99@gmail.com">timhauke99@gmail.com</a></td></tr>
 </table>
@@ -65,28 +66,33 @@ Looking to hire me, or to start a project together? Here is what you need to dec
 
 <p align="center">
   <a href="https://tellersonne.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tellersonne-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tellersonne-en-light.svg"><img alt="Tellersonne: Live at tellersonne.app" src="assets/card-tellersonne-en-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/UplyTech/VectoBeat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vectobeat-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vectobeat-en-light.svg"><img alt="VectoBeat: Continued at UplyTech" src="assets/card-vectobeat-en-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/VectoDE/NodCord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nodcord-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-nodcord-en-light.svg"><img alt="NodCord: Open source" src="assets/card-nodcord-en-light.svg" width="49%"></picture></a>
-</p>
-<p align="center">
   <a href="https://github.com/VectoDE/ServerCommander"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-servercommander-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-servercommander-en-light.svg"><img alt="ServerCommander: Open source" src="assets/card-servercommander-en-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/VectoDE/Self-Updater"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-self-updater-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-self-updater-en-light.svg"><img alt="Self-Updater: Open source" src="assets/card-self-updater-en-light.svg" width="49%"></picture></a>
-</p>
-<p align="center">
   <a href="https://github.com/VectoDE/Linux-Server-Setup-Script"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-linux-setup-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-linux-setup-en-light.svg"><img alt="Linux Server Setup: Open source" src="assets/card-linux-setup-en-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/VectoDE/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-portfolio-en-light.svg"><img alt="Portfolio: Open source" src="assets/card-portfolio-en-light.svg" width="49%"></picture></a>
-</p>
-<p align="center">
   <a href="https://github.com/VectoDE/VectolynCloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vectolyncloud-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vectolyncloud-en-light.svg"><img alt="VectolynCloud: Open source, OpenSSF passing" src="assets/card-vectolyncloud-en-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/VectoDE/linefm-radio-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-linefm-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-linefm-en-light.svg"><img alt="LineFM Radio App: Open source, in development" src="assets/card-linefm-en-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
+  <a href="https://github.com/VectoDE/linefm-radio-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-linefm-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-linefm-en-light.svg"><img alt="LineFM Radio App: Open source, in development" src="assets/card-linefm-en-light.svg" width="49%"></picture></a>
   <a href="https://github.com/VectoDE/tetris-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tetris-studio-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tetris-studio-en-light.svg"><img alt="Tetris Studio: Open source, in development" src="assets/card-tetris-studio-en-light.svg" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://github.com/VectoDE/Notebook-LM-Klon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-relationnotes-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-relationnotes-en-light.svg"><img alt="RelationNotes: Open source" src="assets/card-relationnotes-en-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/VectoDE/LifeVerse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lifeverse-en-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-lifeverse-en-light.svg"><img alt="LifeVerse: Planned for the future" src="assets/card-lifeverse-en-light.svg" width="49%"></picture></a>
 </p>
 
 Every project in one sentence:
 
 - [Tellersonne](https://tellersonne.app): A calm cooking app for iOS, Android and tablets, with public recipe pages and a web admin panel. No ads, no third-party analytics.
+- [VectoBeat](https://github.com/UplyTech/VectoBeat): Discord music bot with Lavalink v4 audio, playlists, fast queue handling and a dynamic equalizer, plus a Next.js control panel. Moved to the UplyTech organisation and is being continued there.
 - [NodCord](https://github.com/VectoDE/NodCord): An Express API with a built-in Discord bot and dashboard. Your frontend runs inside the API or on its own.
 - [ServerCommander](https://github.com/VectoDE/ServerCommander): A modular command-line tool for managing local and remote servers over SSH, FTP and more.
 - [Self-Updater](https://github.com/VectoDE/Self-Updater): Watches a GitHub or GitLab repository and deploys new commits or release tags: restarts your app under PM2, systemd, Docker or Compose, checks its health and rolls back on failure.
@@ -96,8 +102,9 @@ Every project in one sentence:
 - [LineFM Radio App](https://github.com/VectoDE/linefm-radio-app): Flutter app for listening to the LINEFM radio stations live on Android, iOS, web, Windows, macOS and Linux.
 - [Tetris Studio](https://github.com/VectoDE/tetris-studio): Retro-styled Tetris with a deterministic engine: SRS rotation, T-spin scoring, marathon, sprint and ultra modes, CRT themes, gamepad support and account pages, built to grow into a multiplayer game.
 - [RelationNotes](https://github.com/VectoDE/Notebook-LM-Klon): Research notebook in the style of NotebookLM: hybrid search over your own sources, running as one Cloudflare Worker with D1 and R2.
+- [LifeVerse](https://github.com/VectoDE/LifeVerse): Concept for an open-world life simulator with a dynamic story, AI-driven characters and multiplayer. Planned as a future project.
 
-<p align="center"><sub>Live sites: Tellersonne <a href="https://tellersonne.app">tellersonne.app</a>, UplyTech <a href="https://www.uplytech.de">www.uplytech.de</a></sub></p>
+<p align="center"><sub>Live sites: Tellersonne <a href="https://tellersonne.app">tellersonne.app</a>, VectolynCloud <a href="https://vectode.github.io/VectolynCloud/">vectode.github.io/VectolynCloud/</a>, LineFM <a href="https://vectode.github.io/linefm-radio-app/">vectode.github.io/linefm-radio-app/</a>, ID-Generator <a href="https://vectode.github.io/ID-Generator/">vectode.github.io/ID-Generator/</a>, Self-Updater <a href="https://vectode.github.io/Self-Updater/">vectode.github.io/Self-Updater/</a>, UplyTech <a href="https://www.uplytech.de">www.uplytech.de</a></sub></p>
 
 <details>
 <summary><b>Smaller tools and templates</b></summary>
