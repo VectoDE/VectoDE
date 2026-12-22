@@ -76,7 +76,7 @@ PROJECTS = [
      {"en": "A calm cooking app for iOS, Android and tablets, with public recipe pages and a web admin panel. No ads, no third-party analytics.",
       "de": "Eine ruhige Koch-App für iOS, Android und Tablets, mit öffentlichen Rezeptseiten und Web-Adminbereich. Keine Werbung, keine Drittanbieter-Analyse."},
      ["TypeScript", "Cloudflare", "iOS", "Android"]),
-    ("vectobeat", "VectoBeat", "https://vectobeat.uplytech.de", "wave",
+    ("vectobeat", "VectoBeat", "https://github.com/VectoDE/VectoBeat", "wave",
      {"en": "Archived in December 2026", "de": "Im Dezember 2026 archiviert"},
      {"en": "Discord music bot with Lavalink v4 audio, playlists, fast queue handling and a dynamic equalizer, plus a Next.js control panel. Repository archived.",
       "de": "Discord-Musikbot mit Lavalink-v4-Audio, Playlists, schneller Warteschlange und dynamischem Equalizer, dazu ein Next.js-Control-Panel. Repository archiviert."},

@@ -29,3 +29,10 @@ generator scripts under `.github/scripts/`.
 
 Open an issue first for anything beyond a typo, describe the change and how
 you verified it (generator run, link check), and keep the diff focused.
+
+## Issues
+
+Issues are enabled and tracked in the [VectoDE project](https://github.com/users/VectoDE/projects/25).
+Work items carry a task list, and an issue is only closed when all boxes
+are checked: a workflow (`closed-issue-checkbox-guard.yml`) reopens closed
+issues that still contain unchecked tasks.

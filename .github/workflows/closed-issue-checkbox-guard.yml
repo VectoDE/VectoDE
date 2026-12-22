@@ -1,6 +1,3 @@
-# Install this file as .github/workflows/closed-issue-checkbox-guard.yml to activate it.
-# It is staged here because the current GitHub App integration currently receives
-# HTTP 403 when writing under .github/workflows/ (missing workflows permission).
 name: Closed issue checkbox guard
 
 # Rule: a closed issue must not contain unchecked task-list items.
