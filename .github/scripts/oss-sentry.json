@@ -23,42 +23,60 @@
       "title": "fix(dart): Merge users without mutating scope",
       "url": "https://github.com/getsentry/sentry-dart/pull/4336",
       "state": "merged",
-      "release": null
+      "release": {
+        "tag": "10.10.0",
+        "url": "https://github.com/getsentry/sentry-dart/releases/tag/10.10.0"
+      }
     },
     {
       "number": 4338,
       "title": "fix(dart): Respect ByteData view bounds",
       "url": "https://github.com/getsentry/sentry-dart/pull/4338",
       "state": "merged",
-      "release": null
+      "release": {
+        "tag": "10.10.0",
+        "url": "https://github.com/getsentry/sentry-dart/releases/tag/10.10.0"
+      }
     },
     {
       "number": 4340,
       "title": "fix(dart): Handle trailing slash and IPv6 hosts",
       "url": "https://github.com/getsentry/sentry-dart/pull/4340",
       "state": "merged",
-      "release": null
+      "release": {
+        "tag": "10.10.0",
+        "url": "https://github.com/getsentry/sentry-dart/releases/tag/10.10.0"
+      }
     },
     {
       "number": 4342,
       "title": "fix(tracing): Keep baggage values with equal signs",
       "url": "https://github.com/getsentry/sentry-dart/pull/4342",
       "state": "merged",
-      "release": null
+      "release": {
+        "tag": "10.10.0",
+        "url": "https://github.com/getsentry/sentry-dart/releases/tag/10.10.0"
+      }
     },
     {
       "number": 4344,
       "title": "fix(file): Set modified time in setLastModifiedSync",
       "url": "https://github.com/getsentry/sentry-dart/pull/4344",
       "state": "merged",
-      "release": null
+      "release": {
+        "tag": "10.10.0",
+        "url": "https://github.com/getsentry/sentry-dart/releases/tag/10.10.0"
+      }
     },
     {
       "number": 4346,
       "title": "fix(sqflite): Forward devInvokeSqlMethod arguments",
       "url": "https://github.com/getsentry/sentry-dart/pull/4346",
       "state": "merged",
-      "release": null
+      "release": {
+        "tag": "10.10.0",
+        "url": "https://github.com/getsentry/sentry-dart/releases/tag/10.10.0"
+      }
     },
     {
       "number": 4348,
@@ -79,7 +97,10 @@
       "title": "fix(replay): Guard breadcrumb element type on iOS",
       "url": "https://github.com/getsentry/sentry-dart/pull/4352",
       "state": "merged",
-      "release": null
+      "release": {
+        "tag": "10.10.0",
+        "url": "https://github.com/getsentry/sentry-dart/releases/tag/10.10.0"
+      }
     }
   ]
 }

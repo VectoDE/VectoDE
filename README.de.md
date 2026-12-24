@@ -129,14 +129,14 @@ Fixes, die ich an Projekte geschickt habe, die ich nicht selbst betreue - am Dar
 <table>
   <tr><td><b>Pull Request</b></td><td><b>Beitrag</b></td><td><b>Status</b></td></tr>
   <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4234">#4234</a></td><td>fix(ios): Add missing nullability annotations to SentryFlutterReplayScreenshotProvider.h</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.8.0">10.8.0</a></td></tr>
-  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4336">#4336</a></td><td>fix(dart): Merge users without mutating scope</td><td>gemergt</td></tr>
-  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4338">#4338</a></td><td>fix(dart): Respect ByteData view bounds</td><td>gemergt</td></tr>
-  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4340">#4340</a></td><td>fix(dart): Handle trailing slash and IPv6 hosts</td><td>gemergt</td></tr>
-  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4342">#4342</a></td><td>fix(tracing): Keep baggage values with equal signs</td><td>gemergt</td></tr>
-  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4344">#4344</a></td><td>fix(file): Set modified time in setLastModifiedSync</td><td>gemergt</td></tr>
-  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4346">#4346</a></td><td>fix(sqflite): Forward devInvokeSqlMethod arguments</td><td>gemergt</td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4336">#4336</a></td><td>fix(dart): Merge users without mutating scope</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.10.0">10.10.0</a></td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4338">#4338</a></td><td>fix(dart): Respect ByteData view bounds</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.10.0">10.10.0</a></td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4340">#4340</a></td><td>fix(dart): Handle trailing slash and IPv6 hosts</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.10.0">10.10.0</a></td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4342">#4342</a></td><td>fix(tracing): Keep baggage values with equal signs</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.10.0">10.10.0</a></td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4344">#4344</a></td><td>fix(file): Set modified time in setLastModifiedSync</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.10.0">10.10.0</a></td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4346">#4346</a></td><td>fix(sqflite): Forward devInvokeSqlMethod arguments</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.10.0">10.10.0</a></td></tr>
   <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4350">#4350</a></td><td>fix(ci): Read symbol collector token from environment</td><td>gemergt</td></tr>
-  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4352">#4352</a></td><td>fix(replay): Guard breadcrumb element type on iOS</td><td>gemergt</td></tr>
+  <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4352">#4352</a></td><td>fix(replay): Guard breadcrumb element type on iOS</td><td>gemergt · <a href="https://github.com/getsentry/sentry-dart/releases/tag/10.10.0">10.10.0</a></td></tr>
   <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4334">#4334</a></td><td>fix(dart): Preserve scope and client when cloning</td><td>offen</td></tr>
   <tr><td><a href="https://github.com/getsentry/sentry-dart/pull/4348">#4348</a></td><td>fix(link): Honor GraphQL breadcrumb flag</td><td>offen</td></tr>
 </table>
